@@ -289,6 +289,7 @@ class ResearchResult(_Base):
     generated_at: datetime
     funnel: dict[str, int]  # etapa -> número de repos (sección 5.5)
     dropped: dict[str, int]  # motivo -> número descartado
+    dropped_repos: dict[str, list[str]] = Field(default_factory=dict)  # motivo -> repos (para las «salidas»)
     rows: list[RepoRow]  # ya ordenadas según `sort`
     sort: SortKey
     api_usage: dict[str, int] = Field(default_factory=dict)

@@ -191,3 +191,24 @@ class Store:
             for p in sorted(d.glob("*.jsonl")):
                 out.extend(self.load_changes(p.stem))
         return out
+
+    # ------------------------------------------------------------------ consumo de API
+    def add_usage(self, week: str, usage: dict[str, int]) -> None:
+        """Suma el consumo de una corrida al de la semana (`usage/<semana>.json`)."""
+        p = self.root / "usage" / f"{week}.json"
+        current: dict[str, int] = {}
+        if p.is_file():
+            try:
+                raw = json.loads(p.read_text(encoding="utf-8"))
+                current = {str(k): int(v) for k, v in raw.items()}
+            except (ValueError, AttributeError):
+                current = {}
+        for k, v in usage.items():
+            current[k] = current.get(k, 0) + int(v)
+        _write_text(p, json.dumps(current, sort_keys=True))
+
+    def load_usage(self, week: str) -> dict[str, int]:
+        p = self.root / "usage" / f"{week}.json"
+        if not p.is_file():
+            return {}
+        return {str(k): int(v) for k, v in json.loads(p.read_text(encoding="utf-8")).items()}

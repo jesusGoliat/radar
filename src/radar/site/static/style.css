@@ -1,0 +1,34 @@
+:root { --bg:#fff; --fg:#1b1f24; --muted:#59636e; --line:#d8dee4; --accent:#0b5cad; --soft:#f6f8fa; --spark:#0b5cad; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0f1318; --fg:#e6e9ed; --muted:#9aa4af; --line:#2c333b; --accent:#6cb2ff; --soft:#171c22; --spark:#6cb2ff; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); line-height:1.5;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header, main, footer { max-width: 72rem; margin: 0 auto; padding: 0.75rem 1rem; }
+header { border-bottom: 1px solid var(--line); }
+header a { font-weight: 600; }
+a { color: var(--accent); }
+h1 { font-size: 1.5rem; margin: 1rem 0 0.5rem; }
+h2 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
+.muted, footer { color: var(--muted); font-size: 0.9rem; }
+.summary { background: var(--soft); border: 1px solid var(--line); padding: 0.5rem 0.75rem; border-radius: 6px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+th { background: var(--soft); white-space: nowrap; }
+th button { font: inherit; font-weight: 600; background: none; border: 0; color: inherit; cursor: pointer; padding: 0; }
+th button:hover, th button:focus-visible { text-decoration: underline; }
+th[aria-sort="ascending"] button::after { content: " ▲"; }
+th[aria-sort="descending"] button::after { content: " ▼"; }
+.help { margin-left: 0.25rem; font-weight: 400; text-decoration: none; border: 1px solid var(--line); border-radius: 50%; padding: 0 0.35rem; font-size: 0.8rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.inactive { opacity: 0.55; }
+.note { font-size: 0.8rem; color: var(--muted); display: block; }
+.spark { stroke: var(--spark); fill: none; stroke-width: 1.5; vertical-align: middle; }
+.card { border: 1px dashed var(--line); background: var(--soft); border-radius: 6px; padding: 0.5rem 0.9rem; margin-top: 1rem; }
+.badge { font-size: 0.75rem; border: 1px solid var(--line); border-radius: 4px; padding: 0 0.3rem; color: var(--muted); }
+code, .formula { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.formula { background: var(--soft); padding: 0.4rem 0.6rem; border-radius: 4px; margin: 0.3rem 0; }
+dl dt { font-weight: 600; margin-top: 0.5rem; }
+dl dd { margin-left: 0; }

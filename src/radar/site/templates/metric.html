@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Cómo se calcula: {{ h.title }}{% endblock %}
+{% block content %}
+<h1>{{ h.title }}</h1>
+<h2>Fórmula</h2>
+{% for f in h.formula %}<p class="formula">{{ f }}</p>{% endfor %}
+<h2>Fuente</h2>
+<p>{{ h.source }}</p>
+<h2>Qué significa</h2>
+<p>{{ h.meaning }}</p>
+<h2>Límites</h2>
+<p>{{ h.limits }}</p>
+{% if h.marks %}
+<h2>Marcas</h2>
+<dl>{% for name, text in h.marks %}<dt>{{ name }}</dt><dd>{{ text }}</dd>{% endfor %}</dl>
+{% endif %}
+<h2>Otras métricas</h2>
+<ul>{% for k, t in others %}<li><a href="{{ k }}.html">{{ t }}</a></li>{% endfor %}</ul>
+{% endblock %}

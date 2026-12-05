@@ -246,6 +246,7 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
     )
     filtered = noise.apply_filters(disc.candidates, cfg.filters, now=deps.now)
     dropped = {k: len(v) for k, v in filtered.dropped.items()}
+    dropped_repos = {k: sorted(v) for k, v in filtered.dropped.items()}
     deps.progress(f"{len(filtered.kept)} candidatos tras filtros; midiendo estrellas y dependientes")
     rows = measure_all(deps, filtered.kept, week)
     ambiguous = {a.lower() for a in filtered.ambiguous}
@@ -272,6 +273,7 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
         generated_at=deps.now,
         funnel=funnel,
         dropped=dropped,
+        dropped_repos=dropped_repos,
         rows=rows,
         sort=sort,
         api_usage=usage,

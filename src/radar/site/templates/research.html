@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ slug }}{% endblock %}
+{% block content %}
+<h1>{{ slug }} <span class="muted">· {{ week }}</span></h1>
+<p>{{ request }}</p>
+<p class="summary">{{ selections }}</p>
+<p class="muted">Orden inicial: {{ sort_label }}, descendente. Pulsa un encabezado para ordenar; «?» explica cada métrica.</p>
+<div class="table-wrap">
+<table class="sortable">
+<thead><tr>
+<th>#</th>
+<th>Repo</th>
+{% for c in columns %}
+<th class="{{ 'num' if c.num else '' }}"><button type="button">{{ c.label }}</button>{% if c.help %}<a class="help" href="{{ root }}como-se-calcula/{{ c.help }}.html" title="Cómo se calcula: {{ c.label }}">?</a>{% endif %}</th>
+{% endfor %}
+<th>Licencia</th>
+<th>Requisitos</th>
+<th>Estrellas diarias (365 d)</th>
+</tr></thead>
+<tbody>
+{% for r in rows %}
+<tr{% if r.inactive %} class="inactive"{% endif %}>
+<td class="num">{{ loop.index }}</td>
+<td><a href="{{ root }}repos/{{ r.dir }}/index.html">{{ r.repo }}</a>
+<a class="badge" href="{{ r.url }}" rel="noopener noreferrer">GitHub</a>
+{% if r.inactive %}<span class="note">sin commits en 90 días</span>{% endif %}
+{% if r.description %}<span class="note">{{ r.description }}</span>{% endif %}</td>
+{% for c in r.cells %}
+<td class="num" data-value="{{ c.value }}">{{ c.text }}</td>
+{% endfor %}
+<td>{{ r.license }}</td>
+<td>{{ r.requirements }}</td>
+<td>{{ r.spark }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+<h2>Novedades recientes (últimas 4 semanas)</h2>
+{% if changes %}
+<ul>
+{% for ch in changes %}
+<li>{{ ch.week }} · {{ ch.kind }} ·
+{% if ch.dir %}<a href="{{ root }}repos/{{ ch.dir }}/index.html">{{ ch.repo }}</a>{% else %}{{ ch.repo }}{% endif %}
+{% if ch.detail %}· {{ ch.detail }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="muted">Sin novedades en las últimas 4 semanas.</p>
+{% endif %}
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/sort.js"></script>{% endblock %}

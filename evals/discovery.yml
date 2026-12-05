@@ -1,0 +1,32 @@
+# Conjunto de evaluación del descubrimiento (sección 14.1). Aprobado en la fase 2.
+# Nombres canónicos (verificados con GraphQL el 2026-12-05).
+- id: llm-eval
+  request: "herramientas open source para evaluar agentes LLM en Python"
+  expected: [confident-ai/deepeval, vibrantlabsai/ragas, promptfoo/promptfoo, UKGovernmentBEIS/inspect_ai, Arize-ai/phoenix, comet-ml/opik, langfuse/langfuse]
+- id: python-packaging
+  request: "gestores de paquetes y entornos para Python"
+  expected: [astral-sh/uv, pypa/pip, python-poetry/poetry, pdm-project/pdm, pypa/hatch, prefix-dev/pixi, pypa/pipx]
+- id: vector-db
+  request: "bases de datos vectoriales open source"
+  expected: [qdrant/qdrant, milvus-io/milvus, weaviate/weaviate, chroma-core/chroma, lancedb/lancedb, pgvector/pgvector, facebookresearch/faiss]
+- id: web-scraping
+  request: "herramientas de web scraping y crawling en Python"
+  expected: [scrapy/scrapy, apify/crawlee-python, unclecode/crawl4ai, firecrawl/firecrawl, D4Vinci/Scrapling, microsoft/playwright-python]
+- id: static-sites
+  request: "generadores de sitios estáticos"
+  expected: [gohugoio/hugo, withastro/astro, 11ty/buildawesome, getzola/zola, jekyll/jekyll, squidfunk/mkdocs-material, meta/docusaurus]
+- id: observability
+  request: "plataformas open source de observabilidad: logs, métricas y trazas"
+  expected: [grafana/loki, open-telemetry/opentelemetry-collector, prometheus/prometheus, SigNoz/signoz, VictoriaMetrics/VictoriaMetrics, getsentry/sentry, jaegertracing/jaeger]
+- id: js-testing
+  request: "frameworks de testing para JavaScript y TypeScript"
+  expected: [vitest-dev/vitest, jestjs/jest, microsoft/playwright, cypress-io/cypress, mochajs/mocha, avajs/ava]
+- id: python-linting
+  request: "linters y type checkers para Python"
+  expected: [astral-sh/ruff, python/mypy, microsoft/pyright, pylint-dev/pylint, PyCQA/flake8, pyrefly-org/pyrefly, astral-sh/ty]
+- id: local-llm
+  request: "herramientas para correr LLM en local"
+  expected: [ollama/ollama, ggml-org/llama.cpp, vllm-project/vllm, sgl-project/sglang, mudler/LocalAI, exo-explore/exo]
+- id: orchestration
+  request: "orquestadores de workflows y pipelines de datos"
+  expected: [apache/airflow, PrefectHQ/prefect, dagster-io/dagster, spotify/luigi, kestra-io/kestra, flyteorg/flyte, temporalio/temporal]

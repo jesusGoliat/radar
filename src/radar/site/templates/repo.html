@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}{{ repo }}{% endblock %}
+{% block content %}
+<h1>{{ repo }}</h1>
+<p><a href="{{ url }}" rel="noopener noreferrer">{{ url }}</a></p>
+{% if description %}<p class="muted">{{ description }}</p>{% endif %}
+{% if inactive %}<p class="summary">Sin commits en 90 días.</p>{% endif %}
+<p>{{ spark }}</p>
+<h2>Métricas actuales</h2>
+<dl>
+{% for m in metrics %}
+<dt><a href="{{ root }}como-se-calcula/{{ m.help }}.html">{{ m.label }}</a></dt>
+<dd>{{ m.text }}<span class="note">{{ m.provenance }}</span></dd>
+{% endfor %}
+</dl>
+<p>Estrellas totales: {{ stars_total }} · Licencia: {{ license }} · Lenguaje: {{ language }} · Requisitos: {{ requirements }}</p>
+<p>Repos dependientes (aparte, sin sumarse): {{ dependent_repos }}</p>
+<h2>Historial semanal</h2>
+{% if history %}
+<div class="table-wrap">
+<table>
+<thead><tr><th>Semana</th><th class="num">Estrellas 30 d</th><th class="num">Aceleración rel.</th><th class="num">Dependientes</th>
+<th class="num">CAF</th><th>Último commit</th><th class="num">Estrellas</th><th>Medido</th></tr></thead>
+<tbody>
+{% for h in history %}
+<tr><td>{{ h.week }}</td><td class="num">{{ h.stars30 }}</td><td class="num">{{ h.accel }}</td><td class="num">{{ h.dependents }}</td>
+<td class="num">{{ h.caf }}</td><td>{{ h.last_commit }}</td><td class="num">{{ h.stars_total }}</td><td>{{ h.measured }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+{% else %}
+<p class="muted">Sin historial semanal.</p>
+{% endif %}
+<section class="card">
+<h2>Resumen del README (generado por un LLM)</h2>
+<p class="muted">No son métricas: es un resumen automático del README y puede contener errores.</p>
+{% if card %}
+<p><strong>Qué es:</strong> {{ card.que_es }}</p>
+{% if card.para_que_sirve %}<p><strong>Para qué sirve:</strong></p><ul>{% for x in card.para_que_sirve %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+<p><strong>Categoría (según el README):</strong> {{ card.categoria }}</p>
+{% else %}
+<p class="muted">Ficha: {{ card_status }}.</p>
+{% endif %}
+</section>
+{% endblock %}
