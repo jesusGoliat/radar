@@ -179,7 +179,7 @@ def complete_finalists(
             except RadarHTTPError:
                 reqs = {}
 
-        def work(row: RepoRow) -> RepoRow:
+        def work(row: RepoRow, reqs: dict[str, Requirements] = reqs) -> RepoRow:
             row.caf = _caf_for(deps, row, this_week)
             row.card = _card_for(deps, row)
             row.requirements = reqs.get(row.repo)
