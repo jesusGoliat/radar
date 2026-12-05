@@ -17,6 +17,8 @@ from radar.models import ReqState, Requirements, validate_repo_name
 MAX_FILE_BYTES = 100_000
 GPU_PACKAGES = frozenset({"cupy", "tensorflow-gpu", "vllm", "flash-attn", "bitsandbytes"})  # + prefijo "nvidia-"
 LLM_PROVIDERS = frozenset({"openai", "anthropic", "google-genai", "cohere"})
+# SDK de npm equivalentes (decisión 2026-12-05, ver docs/decisiones.md)
+NPM_PROVIDER_ALIASES = {"@anthropic-ai/sdk": "anthropic", "@google/genai": "google-genai", "cohere-ai": "cohere"}
 GRAPHQL_BATCH = 30
 
 
@@ -186,6 +188,7 @@ def evaluate(files: dict[str, tuple[str | None, bool, int]], requested: list[str
                 python_parsed = True
             elif fname == "package.json":
                 deps, node = parse_package_json(text)
+                deps = [NPM_PROVIDER_ALIASES.get(d, d) for d in deps]
                 mandatory.update(deps)
                 node_engine = node
             else:
