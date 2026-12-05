@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-app = ["streamlit>=1.40", "mcp>=1.20"]
+app = ["streamlit>=1.40", "mcp>=1.20,<2"]
 dev = ["pytest>=8", "respx>=0.22", "ruff>=0.8", "mypy>=1.13", "types-PyYAML"]
 
 [project.scripts]

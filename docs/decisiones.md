@@ -47,3 +47,7 @@ Los ajustes A1–A7 aprobados en la fase 2 están en `docs/plan.md` (sección 2)
 ## 2026-12-05 · DeepWiki activado por defecto
 - **Contexto:** el diseño lo define como opcional con *feature flag* («se desactiva con un feature flag»).
 - **Elegida:** activado por defecto en el chat; `RADAR_DEEP_DIVE=0` o `deep_dive: false` lo apagan. Nunca se usa en el workflow.
+
+## 2026-12-05 · mcp fijado a <2
+- **Contexto:** la CI instaló mcp 2.3, que renombra `streamablehttp_client` y cambia el cliente HTTP; mypy falló en `deepwiki.py`.
+- **Elegida:** `mcp>=1.20,<2` (versión probada en vivo contra DeepWiki: 1.28). Migrar a 2.x queda en pendientes.
