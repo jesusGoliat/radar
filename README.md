@@ -244,7 +244,6 @@ Primera medición de `llm-eval` (primera semana, sin caché): 569 peticiones cor
 - **Dependencias dinámicas en `pyproject.toml`** (p. ej. vllm con `dynamic = ["dependencies"]`): no se pueden conocer sin ejecutar código; sin `requirements.txt` raíz, el requisito de GPU sale «no» si el resto no da señal.
 - **Dependientes** favorecen a proyectos antiguos; las **estrellas** no son uso y pueden inflarse o comprarse.
 - **CAF** usa `stats/contributors`, que solo cubre los 100 autores principales y puede responder 202 mientras GitHub calcula.
-- **Falta el PAT de solo lectura** `RADAR_GH_READONLY`: mientras tanto `collect` usa el `GITHUB_TOKEN` del job (1000 peticiones/h; una investigación usa unas 570 la primera semana).
 - La regla de GitHub que desactiva crons tras 60 días sin actividad no está verificada; el chat puede reactivar el workflow.
 - Video pendiente de grabar (guion en `docs/guion-video.md`).
 
