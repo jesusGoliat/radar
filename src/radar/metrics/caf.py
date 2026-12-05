@@ -12,7 +12,7 @@ MAX_PAGES = 5
 
 def is_bot(contributor: dict[str, Any]) -> bool:
     """`type == "Bot"` o login con sufijo `[bot]` (ej.: `Copilot` tiene type Bot sin sufijo)."""
-    raise NotImplementedError
+    return contributor.get("type") == "Bot" or str(contributor.get("login", "")).endswith("[bot]")
 
 
 def compute_caf(contributors: list[dict[str, Any]], *, truncated: bool = False) -> CAFResult:
@@ -21,7 +21,19 @@ def compute_caf(contributors: list[dict[str, Any]], *, truncated: bool = False) 
     `contributors`: elementos con `login`, `type`, `contributions`. Se excluyen bots. Se ordena de mayor a menor
     (no confiar en el orden de entrada). Sin humanos o total 0 -> value=None.
     """
-    raise NotImplementedError
+    counts = sorted((int(c.get("contributions", 0) or 0) for c in contributors if not is_bot(c)), reverse=True)
+    total = sum(counts)
+    n_humans = len(counts)
+    if n_humans == 0 or total <= 0:
+        return CAFResult(value=None, truncated=truncated, n_humans=n_humans, total_commits=total)
+    acc = 0
+    value = n_humans
+    for k, n in enumerate(counts, start=1):
+        acc += n
+        if 2 * acc >= total:
+            value = k
+            break
+    return CAFResult(value=value, truncated=truncated, n_humans=n_humans, total_commits=total)
 
 
 def fetch_caf(client: GitHubClient, repo: str) -> CAFResult:
@@ -29,4 +41,5 @@ def fetch_caf(client: GitHubClient, repo: str) -> CAFResult:
 
     truncated=True si quedaba página siguiente tras MAX_PAGES (GitHub corta también en 500 con detalle).
     """
-    raise NotImplementedError
+    items, truncated = client.get_pages(f"/repos/{repo}/contributors", {"per_page": 100}, max_pages=MAX_PAGES)
+    return compute_caf(items, truncated=truncated)
