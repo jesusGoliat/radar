@@ -109,7 +109,7 @@ def test_max_steps(tmp_path: Path) -> None:
     a = agent(tmp_path, llm)
     events = a.turn("bucle")
     assert len(llm.seen) == MAX_STEPS + 1
-    assert len(tool_messages(a)) == MAX_STEPS
+    assert len(tool_messages(a)) == MAX_STEPS + 1  # la última llamada recibe "límite de herramientas"
     assert events[-1].kind == "error" and "límite" in events[-1].text
 
 
