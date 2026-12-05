@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{ CSP }}">
+<title>{% block title %}Radar{% endblock %} · Radar</title>
+<link rel="stylesheet" href="{{ root }}static/style.css">
+</head>
+<body>
+<header><a href="{{ root }}index.html">Radar</a></header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>Generado el {{ generated }}. Datos de GitHub y ecosyste.ms; el resumen del README lo escribe un LLM.</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -14,3 +14,4 @@ out/
 dist/
 build/
 *.egg-info/
+mi-radar/

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Investigaciones{% endblock %}
+{% block content %}
+<h1>Investigaciones</h1>
+{% if items %}
+<div class="table-wrap">
+<table>
+<thead><tr><th>Investigación</th><th>Petición</th><th>Semana</th><th>Última medición</th><th class="num">Repos</th></tr></thead>
+<tbody>
+{% for it in items %}
+<tr><td><a href="{{ it.slug }}/index.html">{{ it.slug }}</a></td><td>{{ it.request }}</td><td>{{ it.week }}</td>
+<td>{{ it.measured }}</td><td class="num">{{ it.n_rows }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+{% else %}
+<p class="muted">Todavía no hay investigaciones.</p>
+{% endif %}
+{% endblock %}

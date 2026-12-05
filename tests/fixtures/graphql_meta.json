@@ -1,0 +1,1294 @@
+{
+ "names": [
+  "confident-ai/deepeval",
+  "modelscope/evalscope",
+  "strands-agents/evals",
+  "agentscope-ai/OpenJudge",
+  "stanford-crfm/helm",
+  "sarvamai/llm_intent_entity",
+  "RouteWorks/RouterArena",
+  "vishwanathakuthota/openvals",
+  "Aleph-Alpha-Research/eval-framework",
+  "ai-twinkle/Eval",
+  "OpenBMB/UltraEval-Audio",
+  "AliJ026/trace",
+  "CarlWangChina/QwenFeat-Vocal-Score",
+  "microsoft/eureka-ml-insights",
+  "agentevals-dev/agentevals",
+  "awslabs/uaef",
+  "traccia-ai/traccia-py",
+  "microsoft/thinkingbox",
+  "NuGuardAI/nuguard",
+  "evalaiqa/Eval-ai-library",
+  "vibrantlabsai/ragas",
+  "explodinggradients/ragas",
+  "nonexistent-xyz-123/nope"
+ ],
+ "response": {
+  "data": {
+   "r0": {
+    "nameWithOwner": "confident-ai/deepeval",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2023-08-10T05:35:04Z",
+    "pushedAt": "2026-12-04T21:34:49Z",
+    "stargazerCount": 19908,
+    "description": "The LLM Evaluation Framework",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "evaluation-metrics"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation-framework"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-evaluation-framework"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-evaluation-metrics"
+       }
+      },
+      {
+       "topic": {
+        "name": "python"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-04T21:34:45Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r1": {
+    "nameWithOwner": "modelscope/evalscope",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2023-12-07T06:10:49Z",
+    "pushedAt": "2026-12-04T09:16:57Z",
+    "stargazerCount": 3775,
+    "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "performance"
+       }
+      },
+      {
+       "topic": {
+        "name": "rag"
+       }
+      },
+      {
+       "topic": {
+        "name": "vlm"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-04T02:14:37Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r2": {
+    "nameWithOwner": "strands-agents/evals",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-07-31T21:53:35Z",
+    "pushedAt": "2026-12-04T17:17:08Z",
+    "stargazerCount": 273,
+    "description": "A comprehensive evaluation framework for AI agents and LLM applications.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "agentic"
+       }
+      },
+      {
+       "topic": {
+        "name": "agentic-ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "machine-learning"
+       }
+      },
+      {
+       "topic": {
+        "name": "python"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "strands-agents"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-04T17:17:07Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r3": {
+    "nameWithOwner": "agentscope-ai/OpenJudge",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-07-08T06:17:01Z",
+    "pushedAt": "2026-12-04T07:39:56Z",
+    "stargazerCount": 1139,
+    "description": "OpenJudge: A Unified Framework for Holistic Evaluation and Quality Rewards",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "alignment"
+       }
+      },
+      {
+       "topic": {
+        "name": "reward"
+       }
+      },
+      {
+       "topic": {
+        "name": "reward-model"
+       }
+      },
+      {
+       "topic": {
+        "name": "rlhf"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "grader"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-skills"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-agent"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-04T07:39:55Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r4": {
+    "nameWithOwner": "stanford-crfm/helm",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2021-11-29T08:53:17Z",
+    "pushedAt": "2026-09-01T01:33:19Z",
+    "stargazerCount": 2986,
+    "description": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-06-05T20:23:33Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r5": {
+    "nameWithOwner": "sarvamai/llm_intent_entity",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-11-20T13:20:42Z",
+    "pushedAt": "2026-11-12T18:20:54Z",
+    "stargazerCount": 66,
+    "description": "LLM-Eval framework for evaluating performance of ASR models",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": null,
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-04-02T13:55:11Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r6": {
+    "nameWithOwner": "RouteWorks/RouterArena",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-10-05T18:38:19Z",
+    "pushedAt": "2026-11-16T19:07:21Z",
+    "stargazerCount": 162,
+    "description": "RouterArena: An open framework for evaluating LLM routers with standardized datasets, metrics, an automated framework, and a live leaderboard.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-router"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-routing"
+       }
+      },
+      {
+       "topic": {
+        "name": "multi-agent"
+       }
+      },
+      {
+       "topic": {
+        "name": "multi-agent-systems"
+       }
+      },
+      {
+       "topic": {
+        "name": "routing"
+       }
+      },
+      {
+       "topic": {
+        "name": "arena"
+       }
+      },
+      {
+       "topic": {
+        "name": "router-benchmark"
+       }
+      },
+      {
+       "topic": {
+        "name": "router-evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "router-leaderboard"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-16T18:42:48Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r7": {
+    "nameWithOwner": "vishwanathakuthota/openvals",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-04-30T09:01:40Z",
+    "pushedAt": "2026-11-28T04:50:46Z",
+    "stargazerCount": 62,
+    "description": "Open-source AI model evaluation and benchmarking framework for LLMs (OpenAI, Ollama, Claude, Gemini)",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "ai-agents"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-evaluation-framework"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-quality"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-reliability"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-safety"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-testing"
+       }
+      },
+      {
+       "topic": {
+        "name": "calude"
+       }
+      },
+      {
+       "topic": {
+        "name": "gemini"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-benchmarking"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-28T04:50:46Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r8": {
+    "nameWithOwner": "Aleph-Alpha-Research/eval-framework",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-08-17T22:02:29Z",
+    "pushedAt": "2026-12-05T04:12:07Z",
+    "stargazerCount": 50,
+    "description": "Comprehensive LLM evaluation at scale: A production-ready framework for evaluating large language models across multiple benchmarks.",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-05T04:10:49Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r9": {
+    "nameWithOwner": "ai-twinkle/Eval",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-03-31T07:16:11Z",
+    "pushedAt": "2026-09-15T15:14:07Z",
+    "stargazerCount": 119,
+    "description": "High-performance LLM evaluation framework with parallel API calls — up to 17× faster than sequential tools. Supports box, math, and logit-based evaluation.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "eval"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "MIT"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-08-24T17:32:57Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r10": {
+    "nameWithOwner": "OpenBMB/UltraEval-Audio",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2024-11-11T09:41:43Z",
+    "pushedAt": "2026-11-24T03:40:02Z",
+    "stargazerCount": 334,
+    "description": "Your faithful, impartial partner for audio evaluation — know yourself, know your rivals. 真实评测，知己知彼。A unified benchmark framework for ASR/TTS/Audio Codec/audio LLM evaluation",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "speech-recognition"
+       }
+      },
+      {
+       "topic": {
+        "name": "speech-to-speech"
+       }
+      },
+      {
+       "topic": {
+        "name": "speech-to-text"
+       }
+      },
+      {
+       "topic": {
+        "name": "asr"
+       }
+      },
+      {
+       "topic": {
+        "name": "audio-codec"
+       }
+      },
+      {
+       "topic": {
+        "name": "benchmark"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "tts"
+       }
+      },
+      {
+       "topic": {
+        "name": "voice-cloning"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-19T07:49:23Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r11": {
+    "nameWithOwner": "AliJ026/trace",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-05-22T02:45:16Z",
+    "pushedAt": "2026-10-29T18:57:08Z",
+    "stargazerCount": 50,
+    "description": "A deterministic telemetry framework for evaluating oversight-sensitive behavior in LLM agents.",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": {
+     "spdxId": "MIT"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-10-29T18:57:07Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r12": {
+    "nameWithOwner": "CarlWangChina/QwenFeat-Vocal-Score",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-07-04T07:22:20Z",
+    "pushedAt": "2026-08-19T15:44:18Z",
+    "stargazerCount": 202,
+    "description": "VocalVerse: A powerful vocal evaluation framework powered by the Qwen LLMs",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-08-19T09:49:38Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r13": {
+    "nameWithOwner": "microsoft/eureka-ml-insights",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2024-07-18T00:11:52Z",
+    "pushedAt": "2026-12-04T09:25:31Z",
+    "stargazerCount": 187,
+    "description": "A framework for standardizing evaluations of large foundation models, beyond single-score reporting and rankings.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "artificial-intelligence"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation-framework"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "machine-learning"
+       }
+      },
+      {
+       "topic": {
+        "name": "mllm"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-16T18:00:41Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r14": {
+    "nameWithOwner": "agentevals-dev/agentevals",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-02-24T17:54:56Z",
+    "pushedAt": "2026-12-01T15:28:38Z",
+    "stargazerCount": 172,
+    "description": "agentevals is a framework-agnostic evaluations solution based on OpenTelemetry traces",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "agentevals"
+       }
+      },
+      {
+       "topic": {
+        "name": "agents"
+       }
+      },
+      {
+       "topic": {
+        "name": "evals"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-as-judge"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "genai"
+       }
+      },
+      {
+       "topic": {
+        "name": "opentelemetry"
+       }
+      },
+      {
+       "topic": {
+        "name": "otel"
+       }
+      },
+      {
+       "topic": {
+        "name": "tracing"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-01T15:19:14Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r15": {
+    "nameWithOwner": "awslabs/uaef",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-09-15T18:08:34Z",
+    "pushedAt": "2026-11-25T21:46:46Z",
+    "stargazerCount": 201,
+    "description": "Universal Agent Evaluation Framework (UAEF) is a framework-agnostic evaluation system for AI agents. Invoke any agent and score it on multiple metrics spanning tool calling, response quality, safety, performance, and reasoning. Track experiments against baselines, catch regressions automatically, and get LLM-generated insights.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "agent"
+       }
+      },
+      {
+       "topic": {
+        "name": "agentcore"
+       }
+      },
+      {
+       "topic": {
+        "name": "agentic-ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "agents"
+       }
+      },
+      {
+       "topic": {
+        "name": "aws"
+       }
+      },
+      {
+       "topic": {
+        "name": "deepeval"
+       }
+      },
+      {
+       "topic": {
+        "name": "eval"
+       }
+      },
+      {
+       "topic": {
+        "name": "evals"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation-framework"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-21T22:44:37Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r16": {
+    "nameWithOwner": "traccia-ai/traccia-py",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-01-21T16:12:57Z",
+    "pushedAt": "2026-11-27T20:17:26Z",
+    "stargazerCount": 146,
+    "description": "OpenTelemetry-native SDK for AI agent observability, tracing, evaluation, debugging, governance, and runtime policy enforcement. Framework-agnostic and built for OpenAI Agents, LangGraph, CrewAI, and LLM applications in production.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "agent"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-governance"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-monitoring"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-optimization"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-policies"
+       }
+      },
+      {
+       "topic": {
+        "name": "agentic-ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "observability"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-governance-autonomous-systems"
+       }
+      },
+      {
+       "topic": {
+        "name": "agent-monitoring-policy-engine"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-27T20:15:53Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r17": {
+    "nameWithOwner": "microsoft/thinkingbox",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-04-22T19:01:10Z",
+    "pushedAt": "2026-10-15T20:22:28Z",
+    "stargazerCount": 125,
+    "description": "thinkingbox is a framework for defining tool as MCP servers, running LLM agents against them, and evaluating agent behavior — for offline training-data generation, reinforcement-learning training loops, and model evaluation.",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "licenseInfo": {
+     "spdxId": "MIT"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-10-15T20:22:28Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r18": {
+    "nameWithOwner": "NuGuardAI/nuguard",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2026-03-20T01:51:54Z",
+    "pushedAt": "2026-12-04T20:14:46Z",
+    "stargazerCount": 73,
+    "description": "AI red-teaming tool and LLM security framework to evaluate agentic AI applications. Tests prompt injections, handles vulnerability assessment, SBOM generation, and static analysis.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "ai-agents"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-security"
+       }
+      },
+      {
+       "topic": {
+        "name": "agentic-ai"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-red-teaming"
+       }
+      },
+      {
+       "topic": {
+        "name": "mcp"
+       }
+      },
+      {
+       "topic": {
+        "name": "adversarial-machine-learning"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-red-team-tool"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-tools"
+       }
+      },
+      {
+       "topic": {
+        "name": "mcp-server"
+       }
+      },
+      {
+       "topic": {
+        "name": "owasp"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-04T20:14:45Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r19": {
+    "nameWithOwner": "evalaiqa/Eval-ai-library",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2025-10-22T13:02:01Z",
+    "pushedAt": "2026-12-02T08:03:32Z",
+    "stargazerCount": 61,
+    "description": "Comprehensive AI Model Evaluation Framework with advanced techniques including Temperature-Controlled Verdict Aggregation via Generalized Power Mean. Support for multiple LLM providers and 15+ evaluation metrics for RAG systems and AI agents.",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "ai-evaluation"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-evaluation-framework"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-evaluation-metrics"
+       }
+      },
+      {
+       "topic": {
+        "name": "ai-evaluation-tools"
+       }
+      },
+      {
+       "topic": {
+        "name": "aieval"
+       }
+      },
+      {
+       "topic": {
+        "name": "llm-evaluation"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-12-02T08:03:08Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r20": {
+    "nameWithOwner": "vibrantlabsai/ragas",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2023-05-08T17:48:04Z",
+    "pushedAt": "2026-11-14T03:06:20Z",
+    "stargazerCount": 16548,
+    "description": "Supercharge Your LLM Application Evaluations 🚀",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "llmops"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-14T02:30:59Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r21": {
+    "nameWithOwner": "vibrantlabsai/ragas",
+    "isArchived": false,
+    "isFork": false,
+    "createdAt": "2023-05-08T17:48:04Z",
+    "pushedAt": "2026-11-14T03:06:20Z",
+    "stargazerCount": 16548,
+    "description": "Supercharge Your LLM Application Evaluations 🚀",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "llm"
+       }
+      },
+      {
+       "topic": {
+        "name": "llmops"
+       }
+      },
+      {
+       "topic": {
+        "name": "evaluation"
+       }
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "Apache-2.0"
+    },
+    "primaryLanguage": {
+     "name": "Python"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "committedDate": "2026-11-14T02:30:59Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "r22": null
+  },
+  "errors": [
+   {
+    "type": "NOT_FOUND",
+    "path": [
+     "r22"
+    ],
+    "locations": [
+     {
+      "line": 1,
+      "column": 7505
+     }
+    ],
+    "message": "Could not resolve to a Repository with the name 'nonexistent-xyz-123/nope'."
+   }
+  ]
+ }
+}
