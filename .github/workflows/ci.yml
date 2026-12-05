@@ -25,3 +25,5 @@ jobs:
         run: pytest -q -m "not live"
       - name: Evaluación offline (instantáneas grabadas)
         run: radar eval --mode offline
+      - name: Evaluación offline del agente (respuestas grabadas)
+        run: radar eval-agent --mode offline

@@ -38,3 +38,12 @@ Los ajustes A1–A7 aprobados en la fase 2 están en `docs/plan.md` (sección 2)
 - **Contexto:** las novedades comparan semanas; dos ejecuciones en la misma semana reutilizan la medición (caché por repo y semana) y no generan issue.
 - **Elegida:** refinar la investigación guardada añadiendo la variante de consulta «llm evals language:python» (regla de variantes del planner) y volver a ejecutar: las entradas del issue son reales (repos nuevos en la investigación). Las ejecuciones semanales reales quedan programadas por cron.
 - **Descartada:** falsificar una medición de una semana anterior.
+
+## 2026-12-05 · Prompt del agente ajustado con la evaluación
+- **Contexto:** evaluación live del agente (22 casos × 10): herramienta 96 %, herramienta+argumentos 87 %. Fallos sistemáticos: no traducía «compatible con Python 3.12» a `python>=3.12`, usaba `repo_details` en vez de `compare`, ignoraba «producción». En una conversación real además interpretaba («sugiere adopción») e inventaba descripciones.
+- **Elegida:** reglas explícitas en el prompt (correspondencia de requisitos, elección de herramienta, prohibición de interpretaciones y de citas no devueltas por herramientas) y filas con `description` (GitHub, ≤ 200) y `que_es` (ficha validada). Resultado: 100 % / 96 %. Resultados previos en `evals/results_agent_live_prompt_v1.md`.
+- **Descartada:** validar el texto de la respuesta con un segundo LLM (más coste y latencia).
+
+## 2026-12-05 · DeepWiki activado por defecto
+- **Contexto:** el diseño lo define como opcional con *feature flag* («se desactiva con un feature flag»).
+- **Elegida:** activado por defecto en el chat; `RADAR_DEEP_DIVE=0` o `deep_dive: false` lo apagan. Nunca se usa en el workflow.
