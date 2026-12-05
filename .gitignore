@@ -1,0 +1,16 @@
+.env
+.env.*
+scratch/
+PROMPT_*.md
+Radar — Diseño*.md
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+out/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "radar"
+version = "0.1.0"
+description = "Agente investigador de repositorios en GitHub: mide con métricas estándar, sin calificar."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  "httpx>=0.28",
+  "pydantic>=2.10",
+  "pyyaml>=6.0",
+  "python-dotenv>=1.0",
+  "openai>=1.60",
+  "typer>=0.15",
+  "packaging>=24.0",
+  "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "mcp>=1.20"]
+dev = ["pytest>=8", "respx>=0.22", "ruff>=0.8", "mypy>=1.13", "types-PyYAML"]
+
+[project.scripts]
+radar = "radar.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/radar"]
+
+[tool.ruff]
+line-length = 132
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src/radar"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["live: llama a APIs reales (excluido por defecto en CI)"]
