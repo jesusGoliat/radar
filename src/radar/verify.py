@@ -24,8 +24,8 @@ from radar.models import WeekStars
 
 HISTORY_MAX_PAGES = 60
 LAST_DAYS = 14
-STATS_RETRIES = 3
-STATS_WAIT_S = 2.0
+STATS_RETRIES = 8
+STATS_WAIT_S = 5.0  # GitHub calcula las estadísticas en segundo plano (202)
 
 REGISTRIES = {
     "pypi": "pypi.org",

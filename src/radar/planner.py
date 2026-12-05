@@ -16,16 +16,22 @@ from radar.llm import LLM
 _FORBIDDEN_QUALIFIERS = re.compile(r"\b(stars|pushed|archived|fork|created|size|forks|is|sort|order):\S*", re.I)
 
 SYSTEM = """Generas consultas para la Search API de repositorios de GitHub.
-La Search API exige que aparezcan TODOS los términos de una consulta, así que cada consulta debe ser corta:
-2 o 3 palabras clave en inglés, o un único `topic:` con el tema en minúsculas y guiones.
-Devuelve JSON {"queries": [...], "sort_hint": "..."} con 4 o 5 consultas complementarias:
-- 2 o 3 consultas de palabras clave con sinónimos distintos (p. ej. "llm evaluation", "llm testing", "rag evaluation");
-- 1 o 2 consultas `topic:` (p. ej. "topic:llm-evaluation", "topic:llm-eval").
-Si el usuario nombra un lenguaje, añade `language:<lenguaje>` a todas. NO uses calificadores stars:, pushed:,
-archived:, fork:, created:, ni comillas.
-Ejemplo: "herramientas para evaluar agentes LLM en Python" ->
-{"queries": ["llm evaluation language:python", "agent evaluation language:python", "llm testing language:python",
+Reglas de la Search API: exige TODOS los términos de una consulta y NO reduce palabras a su raíz
+("evaluation" no encuentra "evaluations" ni "evaluate"). Por eso:
+- cada consulta es corta: 2 o 3 palabras clave en inglés, o un único `topic:` en minúsculas con guiones;
+- entre las consultas cubre variantes de forma (singular/plural, sustantivo/verbo, abreviaturas: "evaluation",
+  "evaluations", "evals", "evaluate") y sinónimos distintos.
+Devuelve JSON {"queries": [...], "sort_hint": "..."} con exactamente 5 consultas: 3 de palabras clave y 2 `topic:`.
+`language:` filtra por el lenguaje EN QUE ESTÁ ESCRITO el repo. Añádelo a todas las consultas solo si el usuario
+pide herramientas escritas/implementadas en ese lenguaje ("en Python", "written in Go"). Si dice que son PARA un
+lenguaje o ecosistema ("para Python", "for JavaScript"), no uses `language:`: pon el nombre del lenguaje como
+palabra clave (p. ej. "python package manager").
+NO uses calificadores stars:, pushed:, archived:, fork:, created:, ni comillas.
+Ejemplo 1: "herramientas para evaluar agentes LLM en Python" ->
+{"queries": ["llm evaluation language:python", "llm evals language:python", "evaluate llm agents language:python",
 "topic:llm-evaluation language:python", "topic:llm-eval language:python"], "sort_hint": "none"}
+Ejemplo 2: "linters para JavaScript" ->
+{"queries": ["javascript linter", "javascript linting", "js lint", "topic:linter", "topic:eslint"], "sort_hint": "none"}
 sort_hint: "stars_30d" si pide lo nuevo o lo que surge, "accel_rel" si pide lo que acelera,
 "dependents" si pide lo más usado o para producción, "none" en otro caso."""
 

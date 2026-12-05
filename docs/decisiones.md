@@ -18,3 +18,18 @@ Los ajustes A1–A7 aprobados en la fase 2 están en `docs/plan.md` (sección 2)
 - **Contexto:** la primera corrida real generó consultas de 4–5 términos; la Search API exige todos los términos y devolvió 30 repos sin deepeval, ragas ni promptfoo.
 - **Elegida:** prompt con consultas de 2–3 términos o un único `topic:`, y un ejemplo.
 - **Descartada:** búsqueda con OR (la Search API la limita a 5 operadores y empeora la precisión).
+
+## 2026-12-05 · `language:` solo para el lenguaje de implementación; variantes de forma
+- **Contexto:** evaluación live v0.1: «gestores de paquetes para Python» dio recall 0.14 porque el LLM añadió `language:python` (uv y pixi están escritos en Rust) y la Search API no reduce palabras a su raíz («evaluation» no encuentra «evaluations»).
+- **Elegida:** el prompt distingue «en Python» (→ `language:`) de «para Python» (→ palabra clave) y pide variantes de forma entre las 5 consultas. Es una regla general, no específica de los temas del conjunto.
+- **Descartada:** quitar siempre `language:` (empeora la precisión cuando el usuario sí pide el lenguaje de implementación).
+
+## 2026-12-05 · Evaluación offline con instantáneas en vez de cientos de respuestas HTTP
+- **Contexto:** un tema mide 100–400 repos (≈ 800 peticiones); grabarlas con respx haría fixtures enormes.
+- **Elegida:** la evaluación live guarda el `ResearchResult` de cada tema (sin series diarias) en `evals/snapshots/`; el modo offline recalcula los recall desde ahí, sin red (CI). Los módulos se prueban con respx y fixtures reales pequeñas.
+- **Descartada:** cassettes HTTP completos por tema.
+
+## 2026-12-05 · Verificación de CAF con `stats/contributors`
+- **Contexto:** la verificación «a mano» de 5 CAF necesita una fuente independiente; `stats/contributors` devuelve 202 mientras GitHub calcula (la caché depende también del User-Agent).
+- **Elegida:** reintentos (8 × 5 s) y repetir la verificación si sigue en 202; diferencia tolerada ≤ 1 porque el endpoint solo devuelve los 100 autores principales.
+- **Descartada:** contar commits del historial completo (miles de peticiones).
