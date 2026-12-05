@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import os
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -21,6 +22,7 @@ from radar.agent.loop import Agent, TurnEvent
 from radar.agent.tools import Session
 from radar.cli import make_deps
 from radar.config import Settings, load_settings
+from radar.deepwiki import make_deep_dive
 from radar.http import GitHubClient
 from radar.llm import LLM, LLMError
 from radar.models import Change, utcnow
@@ -69,8 +71,17 @@ def tracking_repo() -> str | None:
     return os.environ.get("RADAR_TRACKING_REPO") or None
 
 
+def _deep_dive(settings: Settings) -> Callable[[str, str], dict[str, Any]] | None:
+    try:
+        llm = LLM(settings.role("cards"))
+    except LLMError:
+        return None
+    return make_deep_dive(llm, enabled=settings.deep_dive_enabled)
+
+
 def build_session(settings: Settings) -> Session:
     return Session(
+        deep_dive=_deep_dive(settings),
         settings=settings,
         store=Store(settings.data_dir),
         deps_factory=lambda: make_deps(settings, cards=True, quiet=True),

@@ -33,3 +33,8 @@ Los ajustes A1–A7 aprobados en la fase 2 están en `docs/plan.md` (sección 2)
 - **Contexto:** la verificación «a mano» de 5 CAF necesita una fuente independiente; `stats/contributors` devuelve 202 mientras GitHub calcula (la caché depende también del User-Agent).
 - **Elegida:** reintentos (8 × 5 s) y repetir la verificación si sigue en 202; diferencia tolerada ≤ 1 porque el endpoint solo devuelve los 100 autores principales.
 - **Descartada:** contar commits del historial completo (miles de peticiones).
+
+## 2026-12-05 · Issue real dentro de una sola sesión
+- **Contexto:** las novedades comparan semanas; dos ejecuciones en la misma semana reutilizan la medición (caché por repo y semana) y no generan issue.
+- **Elegida:** refinar la investigación guardada añadiendo la variante de consulta «llm evals language:python» (regla de variantes del planner) y volver a ejecutar: las entradas del issue son reales (repos nuevos en la investigación). Las ejecuciones semanales reales quedan programadas por cron.
+- **Descartada:** falsificar una medición de una semana anterior.

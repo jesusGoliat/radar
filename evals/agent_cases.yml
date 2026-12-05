@@ -1,0 +1,119 @@
+# Casos de evaluación del agente (14.3/14.4): primera herramienta y argumentos correctos.
+# expect.tool: nombre de la primera llamada, o "none" si no debe llamar a ninguna herramienta.
+# expect.none_or: herramientas alternativas aceptadas cuando tool es "none".
+# expect.args: sort, requirements_include, min_stars, min_stars_absent, queries_any_contains,
+#   queries_none_contains, queries_count_between, repo, repos_include.
+- id: nuevo-agentes
+  messages: ["¿Qué hay de nuevo en frameworks de agentes de IA?"]
+  expect:
+    tool: search_repos
+    args: {sort: stars_30d, queries_count_between: [3, 5], min_stars_absent: true, queries_none_contains: ["language:"]}
+- id: surgiendo-rag
+  messages: ["Qué herramientas de RAG están surgiendo ahora mismo"]
+  expect:
+    tool: search_repos
+    args: {sort: stars_30d, queries_count_between: [3, 5]}
+- id: acelerando-evals
+  messages: ["¿Qué está acelerando en evaluación de LLMs?"]
+  expect:
+    tool: search_repos
+    args: {sort: accel_rel, queries_count_between: [3, 5], min_stars_absent: true}
+- id: acelerando-vectordb
+  messages: ["Muéstrame qué bases de datos vectoriales están acelerando"]
+  expect:
+    tool: search_repos
+    args: {sort: accel_rel}
+- id: produccion-observabilidad
+  messages: ["¿Qué herramientas de observabilidad de LLMs uso en producción?"]
+  expect:
+    tool: search_repos
+    args: {sort: dependents, queries_count_between: [3, 5]}
+- id: mas-usado-orquestacion
+  messages: ["Dime lo más usado para orquestación de workflows de datos"]
+  expect:
+    tool: search_repos
+    args: {sort: dependents}
+- id: sin-indicacion
+  messages: ["Busca librerías de guardrails para LLMs"]
+  expect:
+    tool: search_repos
+    args: {sort: stars_30d, min_stars_absent: true}
+- id: min-estrellas
+  messages: ["Busca servidores MCP con al menos 500 estrellas"]
+  expect:
+    tool: search_repos
+    args: {min_stars: 500, queries_count_between: [3, 5]}
+- id: sin-filtros-mencionados
+  messages: ["Quiero ver proyectos de fine-tuning de modelos pequeños"]
+  expect:
+    tool: search_repos
+    args: {min_stars_absent: true, queries_none_contains: ["language:"]}
+- id: req-no-gpu
+  messages: ["Busca herramientas de embeddings que no necesiten GPU"]
+  expect:
+    tool: search_repos
+    args: {requirements_include: [no_gpu]}
+- id: req-python312
+  messages: ["Necesito librerías de parsing de PDF compatibles con Python 3.12"]
+  expect:
+    tool: search_repos
+    args: {requirements_include: ["python>=3.12"]}
+- id: req-sin-openai
+  messages: ["Frameworks de agentes que funcionen sin depender de OpenAI"]
+  expect:
+    tool: search_repos
+    args: {requirements_include: [no_openai]}
+- id: req-multiples
+  messages: ["Busca herramientas de evaluación de RAG sin GPU y sin OpenAI, en lo más usado"]
+  expect:
+    tool: search_repos
+    args: {sort: dependents, requirements_include: [no_gpu, no_openai]}
+- id: lenguaje-en-python
+  messages: ["Busca herramientas de testing de LLMs escritas en Python"]
+  expect:
+    tool: search_repos
+    args: {queries_any_contains: ["language:python"]}
+- id: lenguaje-para-python
+  messages: ["Busca herramientas de visualización de datos para Python"]
+  expect:
+    tool: search_repos
+    args: {queries_none_contains: ["language:"], queries_any_contains: ["python"]}
+- id: detalles-repo
+  messages: ["Dame las métricas de langchain-ai/langgraph"]
+  expect:
+    tool: repo_details
+    args: {repo: langchain-ai/langgraph}
+- id: leer-readme
+  messages: ["Léeme el README de run-llama/llama_index"]
+  expect:
+    tool: read_readme
+    args: {repo: run-llama/llama_index}
+- id: comparar
+  messages: ["Compara chroma-core/chroma, qdrant/qdrant y weaviate/weaviate"]
+  expect:
+    tool: compare
+    args: {repos_include: [chroma-core/chroma, qdrant/qdrant, weaviate/weaviate]}
+- id: saludo
+  messages: ["Hola, ¿qué tal?"]
+  expect:
+    tool: none
+- id: concepto-caf
+  messages: ["¿Qué es el CAF?"]
+  expect:
+    tool: none
+    none_or: [repo_details]
+- id: sin-guardar
+  messages: ["Busca herramientas de prompt engineering y enséñame la tabla"]
+  expect:
+    tool: search_repos
+    args: {queries_count_between: [3, 5]}
+- id: en-new-agents
+  messages: ["What's new in open source coding agents?"]
+  expect:
+    tool: search_repos
+    args: {sort: stars_30d, min_stars_absent: true, queries_count_between: [3, 5]}
+- id: en-production
+  messages: ["Which LLM gateway libraries are most used in production? Python 3.11 at least."]
+  expect:
+    tool: search_repos
+    args: {sort: dependents, requirements_include: ["python>=3.11"]}

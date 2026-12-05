@@ -96,6 +96,10 @@ def row_dict(row: Any, today: Any) -> dict[str, Any]:
         "stars_total": f"{r.meta.stars_total:,}",
         "license": fmt.license_label(r.meta.license_spdx),
         "language": r.meta.language or "—",
+        # Texto corto de terceros procesado por código (10.3): descripción de GitHub sin saltos, ≤ 200.
+        "description": " ".join(r.meta.description.split())[:200],
+        # Resumen del README hecho por el LLM en cuarentena, ya validado (o vacío).
+        "que_es": r.card.card.que_es if r.card and r.card.status == "ok" and r.card.card else "",
         "finalist": r.finalist,
         "inactive_90d": r.inactive_90d,
     }
@@ -332,6 +336,8 @@ def deep_dive(session: Session, args: DeepDiveArgs) -> ToolResult:
     if session.deep_dive is None:
         return ToolResult.error("deep_dive desactivado")
     answer = session.deep_dive(args.repo, args.question)
+    if isinstance(answer, dict) and "error" in answer:
+        return ToolResult.error(str(answer["error"]))
     return ToolResult(ok=True, summary=f"Respuesta sobre {args.repo}", payload=answer)
 
 
