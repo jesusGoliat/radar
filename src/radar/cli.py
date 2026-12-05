@@ -209,6 +209,40 @@ def eval_cmd(
     sys.stdout.write(table + "\n")
 
 
+@app.command("eval-agent")
+def eval_agent_cmd(
+    mode: Annotated[str, typer.Option(help="offline (re-evalúa lo grabado, sin red) | live (API real, a mano)")] = "offline",
+    repetitions: Annotated[int, typer.Option(min=1, help="Repeticiones por caso (solo live)")] = 1,
+    cases: Annotated[Path, typer.Option(help="Casos de evaluación")] = Path("evals/agent_cases.yml"),
+    recorded: Annotated[Path, typer.Option(help="Respuestas grabadas")] = Path("evals/agent_recorded.json"),
+    out: Annotated[Path | None, typer.Option(help="Escribir el resumen en este archivo")] = None,
+) -> None:
+    """Evalúa el agente: % de casos con la herramienta y los argumentos correctos."""
+    from radar import evals_agent
+
+    if mode not in ("offline", "live"):
+        _err(f"Modo no válido: {mode}")
+        raise typer.Exit(2)
+    try:
+        loaded = evals_agent.load_cases(cases)
+    except (OSError, ValueError) as e:
+        _err(f"No se pudo leer {cases}: {e}")
+        raise typer.Exit(2) from None
+    if mode == "offline":
+        try:
+            scores = evals_agent.replay(loaded, recorded)
+        except (OSError, ValueError) as e:
+            _err(f"No se pudo leer {recorded}: {e}")
+            raise typer.Exit(2) from None
+    else:
+        scores = evals_agent.run(loaded, LLM(load_settings().role("chat")), repetitions)
+        evals_agent.record(scores, recorded)
+    text = evals_agent.summary(scores)
+    if out:
+        out.write_text(text + "\n", encoding="utf-8")
+    sys.stdout.write(text + "\n")
+
+
 @verify_app.command("stars-checkpoint")
 def verify_stars_checkpoint(
     repos: Annotated[str, typer.Option(help="Repos owner/repo separados por comas")],
@@ -333,6 +367,22 @@ def notify(
         with GitHubClient(token) as gh:
             number = publish(gh, repo, title, body, slug=slug)
         _err(f"{slug}: issue #{number}")
+
+
+@app.command()
+def chat(
+    console: Annotated[bool, typer.Option("--console", help="Chat en la terminal en vez de la app web")] = False,
+) -> None:
+    """Abre el chat de Radar (app Streamlit; con --console, en la terminal)."""
+    if console:
+        from radar.app import run_console
+
+        run_console()
+        return
+    import subprocess
+
+    app_path = Path(__file__).with_name("app.py")
+    raise typer.Exit(subprocess.call([sys.executable, "-m", "streamlit", "run", str(app_path)]))
 
 
 def _sort_key(value: str) -> SortKey:

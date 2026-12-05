@@ -1,6 +1,7 @@
 """Dashboard estático (sección 13). Jinja2 con autoescape, sin HTML crudo, sin recursos remotos.
 
 Estructura generada en `out_dir`:
+    feed.xml                                     feed Atom con las novedades semanales
     index.html                                   índice de investigaciones (fecha de la última medición)
     <slug>/index.html                            página de la investigación
     repos/<owner>__<repo>/index.html             página por repo (historial semanal, procedencia, ficha)
@@ -23,6 +24,7 @@ from radar import fmt
 from radar.metrics.stars import daily_series
 from radar.models import SLUG_RE, CAFResult, Change, MetricsRecord, RepoRow, ResearchResult, iso_week, repo_dir_name
 from radar.report import DROP_LABELS
+from radar.site.feed import build_feed
 from radar.site.help import HELP
 from radar.sorting import SORT_LABELS, metric_value
 from radar.storage import Store
@@ -338,6 +340,9 @@ def build_site(store: Store, out_dir: Path, *, site_url: str = "", now_iso: str 
     for name in ("sort.js", "style.css"):
         shutil.copyfile(_HERE / "static" / name, static / name)
         written.append(static / name)
+    feed = out_dir / "feed.xml"
+    feed.write_text(build_feed(store, site_url, now.isoformat()), encoding="utf-8")
+    written.append(feed)
     nojekyll = out_dir / ".nojekyll"
     nojekyll.write_text("", encoding="utf-8")
     written.append(nojekyll)

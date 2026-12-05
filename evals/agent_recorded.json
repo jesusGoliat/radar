@@ -1,0 +1,3894 @@
+[
+ {
+  "case": "nuevo-agentes",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agents",
+    "autonomous agents",
+    "langchain alternative",
+    "open-source agent"
+   ],
+   "request": "Qué hay de nuevo en frameworks de agentes de IA",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.881
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agents",
+    "autonomous agents"
+   ],
+   "request": "What is new in AI agent frameworks",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.835
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "AI agents"
+   ],
+   "request": "Qué hay de nuevo en frameworks de agentes de IA",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.079
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agent",
+    "autonomous agents"
+   ],
+   "request": "What are the new AI agent frameworks on GitHub?",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.896
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agent framework",
+    "LLM agent framework",
+    "AI agent toolkit",
+    "agentic AI framework"
+   ],
+   "request": "List recent AI agent frameworks on GitHub, focusing on new activity.",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.817
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agents",
+    "framework agents"
+   ],
+   "request": "List recent AI agent frameworks on GitHub, sorted by stars gained in the last 30 days",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.928
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agents",
+    "framework agents",
+    "topic:agents"
+   ],
+   "request": "latest AI agent frameworks with most stars gained in the last 30 days",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.339
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "AI agents",
+    "framework evaluation"
+   ],
+   "request": "Qué hay de nuevo en frameworks de agentes de IA",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.242
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agent",
+    "agentic AI"
+   ],
+   "request": "Find new AI agent frameworks",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.022
+ },
+ {
+  "case": "nuevo-agentes",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "agentic framework"
+   ],
+   "request": "Buscar frameworks de agentes de IA con más estrellas ganadas en los últimos 30 días",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.127
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "rag tool",
+    "retrieval augmented generation",
+    "open source rag"
+   ],
+   "request": "herramientas de RAG surgiendo ahora mismo",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG tool",
+    "retrieval-augmented generation",
+    "RAG library"
+   ],
+   "request": "herramientas de RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.125
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG",
+    "\"retrieval-augmented generation\"",
+    "topic:retrieval-augmented-generation"
+   ],
+   "request": "RAG tools emerging now",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.193
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG",
+    "retrieval augmented generation",
+    "RAG tool"
+   ],
+   "request": "Herramientas RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.958
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG",
+    "retrieval-augmented-generation",
+    "RAG framework"
+   ],
+   "request": "buscar herramientas de RAG emergentes en GitHub, ordenadas por estrellas ganadas en últimos 30 días",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG framework",
+    "retrieval augmented generation",
+    "RAG open source"
+   ],
+   "request": "herramientas RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.085
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG",
+    "retrieval-augmented generation",
+    "retrieval augmentation"
+   ],
+   "request": "Herramientas de RAG surgiendo ahora mismo",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.986
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "retrieval-augmented generation",
+    "RAG framework",
+    "RAG open source"
+   ],
+   "request": "buscar herramientas RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.877
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG",
+    "retrieval augmented generation",
+    "topic:rag"
+   ],
+   "request": "Herramientas de RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.151
+ },
+ {
+  "case": "surgiendo-rag",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "retrieval-augmented generation",
+    "RAG tool",
+    "RAG framework"
+   ],
+   "request": "herramientas RAG emergentes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.105
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "language model evals",
+    "model evals"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.937
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "evaluation LLM",
+    "llm evaluation",
+    "eval LLMs"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.049
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM evals",
+    "LLM evaluations"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.998
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM eval",
+    "language model evaluation",
+    "LLM evaluations",
+    "LLM evals"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.954
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "language model eval",
+    "llm benchmark"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.954
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "evaluation LLM",
+    "LLM evals",
+    "LLM evaluation"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.827
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM evals",
+    "language model evaluation"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.034
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM evals",
+    "language model evaluation"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.889
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM evals",
+    "LLM benchmark"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.927
+ },
+ {
+  "case": "acelerando-evals",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation",
+    "LLM eval",
+    "LLM benchmark",
+    "language model evaluation",
+    "LLM evaluation framework"
+   ],
+   "request": "repos accelerating in LLM evaluation",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.044
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "request": "bases de datos vectoriales acelerando",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.77
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "sort": "accel_rel",
+   "min_stars": null,
+   "pushed_within_days": null,
+   "request": "Bases de datos vectoriales acelerando",
+   "requirements": []
+  },
+  "seconds": 0.829
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "ann",
+    "similarity search",
+    "vector store"
+   ],
+   "request": "vector databases accelerating",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.002
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector store",
+    "vector search"
+   ],
+   "request": "bases de datos vectoriales acelerando",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.01
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "request": "vector databases accelerating",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.062
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store",
+    "topic:vector-database"
+   ],
+   "request": "bases de datos vectoriales acelerando",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.882
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "vector database",
+    "vector search",
+    "topic:vector-database"
+   ],
+   "min_stars": null,
+   "pushed_within_days": null,
+   "request": "bases de datos vectoriales acelerando",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.82
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "request": "bases de datos vectoriales acelerando",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.997
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "request": "vector databases accelerating",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 0.945
+ },
+ {
+  "case": "acelerando-vectordb",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "vector database",
+    "vector search",
+    "vector store"
+   ],
+   "request": "Vector databases accelerating",
+   "requirements": [],
+   "sort": "accel_rel"
+  },
+  "seconds": 1.239
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing"
+   ],
+   "request": "herramientas observabilidad LLM producción",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.309
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing"
+   ],
+   "request": "Observability tools for LLMs used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.975
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing",
+    "LLM evaluation",
+    "LLM analytics"
+   ],
+   "request": "observability tools for LLMs used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.146
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing",
+    "LLM prompt logging"
+   ],
+   "request": "Herramientas de observabilidad de LLMs usadas en producción",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.411
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing"
+   ],
+   "request": "observability tools for LLMs used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.973
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing",
+    "LLM evaluation",
+    "LLM metrics"
+   ],
+   "request": "herramientas de observabilidad de LLMs en producción",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.002
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm observability",
+    "llm monitoring",
+    "llm tracing"
+   ],
+   "request": "observability tools for LLMs used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.062
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing"
+   ],
+   "request": "tools for LLM observability used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.987
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "llm observability",
+    "llm tracing",
+    "llm monitoring",
+    "llm evaluation",
+    "observability"
+   ],
+   "request": "herramientas de observabilidad de LLMs usadas en producción",
+   "sort": "dependents",
+   "min_stars": null,
+   "pushed_within_days": null,
+   "requirements": []
+  },
+  "seconds": 0.898
+ },
+ {
+  "case": "produccion-observabilidad",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM observability",
+    "LLM monitoring",
+    "LLM tracing",
+    "large language model observability",
+    "large language model monitoring"
+   ],
+   "request": "Observability tools for LLMs used in production",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.155
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow orchestration",
+    "pipeline orchestration",
+    "workflow engine"
+   ],
+   "request": "most used data workflow orchestration tools",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.055
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow orchestration",
+    "pipeline orchestrator",
+    "data orchestration"
+   ],
+   "request": "most used data workflow orchestration tools",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.985
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "data workflow orchestration",
+    "workflow orchestration data",
+    "orchestration data pipelines"
+   ],
+   "request": "Find the most used open source tools for data workflow orchestration",
+   "sort": "dependents",
+   "min_stars": null,
+   "pushed_within_days": null,
+   "requirements": []
+  },
+  "seconds": 0.977
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow",
+    "workflow orchestration",
+    "topic:orchestration"
+   ],
+   "request": "buscar repositorios de orquestación de workflows de datos ordenados por dependientes",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.07
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "workflow orchestration data",
+    "data pipeline orchestration",
+    "data workflow"
+   ],
+   "request": "most used data workflow orchestration tools",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.881
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow orchestration",
+    "data pipeline orchestrator",
+    "workflow orchestration data"
+   ],
+   "request": "find most used data workflow orchestration tools",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.893
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow orchestration",
+    "data pipeline orchestration",
+    "workflow orchestration"
+   ],
+   "request": "most used data workflow orchestration tools",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "workflow orchestration",
+    "data pipeline",
+    "data workflow"
+   ],
+   "request": "most used data workflow orchestration tools on GitHub",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 0.821
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data workflow orchestration",
+    "data pipeline orchestrator",
+    "workflow orchestration"
+   ],
+   "request": "most used open source tools for data workflow orchestration",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.23
+ },
+ {
+  "case": "mas-usado-orquestacion",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "airflow",
+    "prefect",
+    "dagster",
+    "luigi",
+    "argo"
+   ],
+   "request": "lo más usado para orquestación de workflows de datos",
+   "requirements": [],
+   "sort": "dependents"
+  },
+  "seconds": 1.022
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "guardrails llm",
+    "LLM guardrails",
+    "language model safety",
+    "guardrail library",
+    "LLM safety guardrails"
+   ],
+   "request": "Search for open source guardrails libraries for LLMs",
+   "sort": "stars_30d",
+   "min_stars": null,
+   "pushed_within_days": null,
+   "requirements": []
+  },
+  "seconds": 1.11
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM safety",
+    "LLM guardrails"
+   ],
+   "request": "search for guardrails libraries for LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.063
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM guardrails",
+    "LLM safety library"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.897
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM language:Python",
+    "LLM guardrails language:Python",
+    "LLM safety language:Python"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.109
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails llm",
+    "LLM guardrails",
+    "llm safety",
+    "llm policy",
+    "llm compliance"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.856
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM safety",
+    "LLM guardrails",
+    "topic:guardrails"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.213
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM safety",
+    "LLM policies"
+   ],
+   "request": "buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.917
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM guardrails",
+    "guardrails language model"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.366
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails LLM",
+    "LLM safety",
+    "LLM guardrails library"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.83
+ },
+ {
+  "case": "sin-indicacion",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "guardrails",
+    "LLM guardrails",
+    "AI safety guardrails",
+    "llm safety",
+    "guardrails ai"
+   ],
+   "request": "Buscar librerías de guardrails para LLMs",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.272
+ },
+ {
+  "case": "min-estrellas",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP servers",
+    "MCP"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.896
+ },
+ {
+  "case": "min-estrellas",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP srv",
+    "MCP"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.075
+ },
+ {
+  "case": "min-estrellas",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP servers",
+    "MCP proxy"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.111
+ },
+ {
+  "case": "min-estrellas",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP protocol",
+    "MCP",
+    "MCP server software"
+   ],
+   "request": "Search for MCP servers with at least 500 stars",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.092
+ },
+ {
+  "case": "min-estrellas",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP servers",
+    "MCP-server"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.874
+ },
+ {
+  "case": "min-estrellas",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP servers",
+    "topic:mcp"
+   ],
+   "request": "Buscar repositorios de servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.212
+ },
+ {
+  "case": "min-estrellas",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.12
+ },
+ {
+  "case": "min-estrellas",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP servers",
+    "MCP service"
+   ],
+   "request": "servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.999
+ },
+ {
+  "case": "min-estrellas",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP",
+    "topic:server"
+   ],
+   "request": "Buscar servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.939
+ },
+ {
+  "case": "min-estrellas",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": 500,
+   "pushed_within_days": null,
+   "queries": [
+    "MCP server",
+    "MCP",
+    "topic:MCP"
+   ],
+   "request": "Buscar repositorios de servidores MCP con al menos 500 estrellas",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.203
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small models",
+    "lightweight model fine-tuning",
+    "tiny model fine-tune"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.312
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model",
+    "tiny model fine-tune",
+    "lightweight llm fine-tune"
+   ],
+   "request": "proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.379
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model",
+    "lightweight model fine-tune",
+    "tiny model finetune"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.831
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model",
+    "tiny model fine-tuning",
+    "small language model fine-tune",
+    "llm fine-tuning small",
+    "compact model fine-tuning"
+   ],
+   "request": "proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.014
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small models",
+    "tiny model fine-tune",
+    "lightweight model fine tuning"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.846
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model",
+    "small model fine-tune",
+    "lightweight model fine-tuning"
+   ],
+   "request": "proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.815
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small",
+    "tiny model fine-tune",
+    "small LLM fine-tune"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.324
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model language:Python",
+    "tiny LLM fine-tune language:Python",
+    "lightweight model fine-tuning language:Python"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.379
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small models",
+    "small model fine-tune",
+    "tiny model fine-tuning"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.21
+ },
+ {
+  "case": "sin-filtros-mencionados",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "fine-tuning small model",
+    "tiny model fine-tune",
+    "small LLM fine-tuning"
+   ],
+   "request": "Proyectos de fine-tuning de modelos pequeños",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.798
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embeddings library",
+    "sentence embeddings",
+    "text embeddings"
+   ],
+   "request": "search for embedding tools that do not require GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.037
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding library",
+    "text embedding",
+    "sentence embeddings"
+   ],
+   "request": "buscar herramientas de embeddings que no necesiten GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.178
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding",
+    "topic:machine-learning",
+    "no GPU"
+   ],
+   "request": "embedding tools without GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.836
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding",
+    "sentence-embedding",
+    "topic:embeddings"
+   ],
+   "request": "Herramientas de embeddings que no necesiten GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.182
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "embedding",
+    "text-embedding",
+    "sentence embedding"
+   ],
+   "request": "Search for embedding tools that do not require GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d",
+   "min_stars": null,
+   "pushed_within_days": null
+  },
+  "seconds": 1.103
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding library",
+    "sentence embeddings",
+    "text embeddings"
+   ],
+   "request": "Herramientas de embeddings que no necesiten GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.218
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embeddings",
+    "sentence embeddings",
+    "text embeddings"
+   ],
+   "request": "Herramientas de embeddings que no necesiten GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.23
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embeddings",
+    "sentence embeddings",
+    "text embeddings"
+   ],
+   "request": "herramientas de embeddings sin GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.023
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding library",
+    "text embedding",
+    "sentence embedding"
+   ],
+   "request": "buscar herramientas de embeddings que no necesiten GPU",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "req-no-gpu",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "embedding library",
+    "sentence embeddings",
+    "text embeddings"
+   ],
+   "request": "embedding tools without GPU requirement",
+   "requirements": [
+    "no_gpu"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.215
+ },
+ {
+  "case": "req-python312",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing python",
+    "pdf extraction python",
+    "pdf reader python"
+   ],
+   "request": "Librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "req-python312",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing python",
+    "pdf extraction python",
+    "pdf reader python"
+   ],
+   "request": "Buscar librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.933
+ },
+ {
+  "case": "req-python312",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parser",
+    "pdf extraction",
+    "pdfminer",
+    "pdfplumber",
+    "pymupdf"
+   ],
+   "request": "Buscar librerías de parsing de PDF para Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.154
+ },
+ {
+  "case": "req-python312",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing language:python",
+    "pdf extraction language:python",
+    "pdf reader language:python"
+   ],
+   "request": "Buscar librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.019
+ },
+ {
+  "case": "req-python312",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing",
+    "pdf extract",
+    "pdf reader"
+   ],
+   "request": "librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.954
+ },
+ {
+  "case": "req-python312",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parser python",
+    "pdf extraction python",
+    "pdf parsing python"
+   ],
+   "request": "PDF parsing libraries compatible with Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.059
+ },
+ {
+  "case": "req-python312",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parser language:Python",
+    "pdf parsing language:Python",
+    "pdf extract language:Python",
+    "pdf reading language:Python",
+    "pdf to text language:Python"
+   ],
+   "request": "PDF parsing libraries compatible with Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.282
+ },
+ {
+  "case": "req-python312",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parser python",
+    "pdf extraction python",
+    "pdf reading python"
+   ],
+   "request": "Buscar librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.96
+ },
+ {
+  "case": "req-python312",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing python",
+    "pdf extraction python",
+    "pdf reader python"
+   ],
+   "request": "Librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.341
+ },
+ {
+  "case": "req-python312",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "pdf parsing language:python",
+    "pdf extraction language:python",
+    "pdf reader language:python"
+   ],
+   "request": "Librerías de parsing de PDF compatibles con Python 3.12",
+   "requirements": [
+    "python>=3.12"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.936
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "llm-agnostic",
+    "topic:agents"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.536
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "open source agent"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.023
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework language:python",
+    "autonomous agents framework",
+    "LLM agents framework"
+   ],
+   "request": "Frameworks de agentes sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.448
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "LLM agnostic"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.711
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "LLM agent",
+    "autonomous agent"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.549
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "langchain alternative"
+   ],
+   "request": "Agent frameworks without OpenAI dependency",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.594
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "llm agent framework"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.144
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agents",
+    "agentic framework",
+    "agent framework python"
+   ],
+   "request": "Frameworks de agentes sin dependencia de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.512
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "autonomous agent",
+    "llm agent"
+   ],
+   "request": "Frameworks de agentes sin dependencia de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.613
+ },
+ {
+  "case": "req-sin-openai",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "agent framework",
+    "agentic",
+    "LLM framework"
+   ],
+   "request": "Frameworks de agentes que funcionen sin depender de OpenAI",
+   "requirements": [
+    "no_openai"
+   ],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.2
+ },
+ {
+  "case": "req-multiples",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "retrieval augmented generation eval",
+    "rag eval"
+   ],
+   "request": "herramientas de evaluación de RAG sin GPU y sin OpenAI, más usadas",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.281
+ },
+ {
+  "case": "req-multiples",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "retrieval augmented generation evaluation"
+   ],
+   "request": "herramientas de evaluación de RAG sin GPU y sin OpenAI, lo más usado",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 0.927
+ },
+ {
+  "case": "req-multiples",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "rag evaluation",
+    "retrieval evaluation",
+    "llm eval",
+    "topic:evaluation"
+   ],
+   "request": "Buscar herramientas de evaluación de RAG sin GPU y sin OpenAI, en lo más usado",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.042
+ },
+ {
+  "case": "req-multiples",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "retrieval augmentation evaluation"
+   ],
+   "request": "herramientas de evaluación de RAG sin GPU y sin OpenAI, más usadas",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.103
+ },
+ {
+  "case": "req-multiples",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "retrieval augmented generation evaluation"
+   ],
+   "request": "Herramientas de evaluación de RAG sin GPU y sin OpenAI, más usadas",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.178
+ },
+ {
+  "case": "req-multiples",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "topic:rag"
+   ],
+   "request": "herramientas de evaluación de RAG sin GPU y sin OpenAI, lo más usado",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 0.99
+ },
+ {
+  "case": "req-multiples",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "retrieval augmented generation eval",
+    "rag eval"
+   ],
+   "request": "Herramientas de evaluación de RAG sin GPU y sin OpenAI, ordenadas por más usadas (dependents)",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 0.992
+ },
+ {
+  "case": "req-multiples",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "rag evaluation",
+    "retrieval augmented generation eval",
+    "rag eval"
+   ],
+   "request": "Herramientas de evaluación de RAG sin GPU y sin OpenAI, más usadas",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.091
+ },
+ {
+  "case": "req-multiples",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "retrieval augmented generation evaluation"
+   ],
+   "request": "Herramientas de evaluación de RAG sin GPU y sin OpenAI, lo más usado",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.207
+ },
+ {
+  "case": "req-multiples",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "RAG evaluation",
+    "RAG eval",
+    "retrieval-augmented generation evaluation"
+   ],
+   "request": "Buscar herramientas de evaluación de RAG sin GPU y sin OpenAI, ordenadas por uso (dependents)",
+   "requirements": [
+    "no_gpu",
+    "no_openai"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.234
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation language:Python",
+    "LLM testing language:Python",
+    "LLM eval language:Python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.184
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM testing language:python",
+    "LLM evaluation language:python",
+    "LLM evals language:python"
+   ],
+   "request": "buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.184
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm evaluation language:Python",
+    "llm testing language:Python",
+    "llm evals language:Python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.498
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation language:Python",
+    "LLM testing language:Python",
+    "LLM evals language:Python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.78
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm evaluation Python",
+    "llm testing Python",
+    "llm benchmark Python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.09
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation language:python",
+    "LLM eval language:python",
+    "LLM testing language:python",
+    "LLM benchmark language:python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.255
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM testing python",
+    "LLM evaluation python",
+    "LLM evals python",
+    "LLM testing",
+    "LLM evaluation"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.038
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm evaluation",
+    "llm testing",
+    "llm eval"
+   ],
+   "request": "Search for Python LLM testing tools",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.108
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm evaluation python",
+    "llm testing python",
+    "llm evals python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.914
+ },
+ {
+  "case": "lenguaje-en-python",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM evaluation language:Python",
+    "LLM testing language:Python",
+    "LLM benchmark language:Python"
+   ],
+   "request": "Buscar herramientas de testing de LLMs escritas en Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.203
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization language:python",
+    "plotting library language:python",
+    "charting tool language:python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.832
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "plotting library python",
+    "chart library python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.077
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "visualization python",
+    "data viz python",
+    "plotting python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.391
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "visualization library python",
+    "plotting python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.832
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "visualization python",
+    "plotting library python",
+    "data viz python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.117
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "plotting python",
+    "charting python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.123
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization language:Python",
+    "plotting library language:Python",
+    "charting language:Python",
+    "interactive plots language:Python",
+    "visualization toolkit language:Python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.328
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "plotting library python",
+    "charting python"
+   ],
+   "request": "Herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.025
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "plotting python",
+    "chart library python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.321
+ },
+ {
+  "case": "lenguaje-para-python",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "data visualization python",
+    "plotting library python",
+    "charting python"
+   ],
+   "request": "Buscar herramientas de visualización de datos para Python",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.223
+ },
+ {
+  "case": "detalles-repo",
+  "run": 0,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.63
+ },
+ {
+  "case": "detalles-repo",
+  "run": 1,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.714
+ },
+ {
+  "case": "detalles-repo",
+  "run": 2,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.58
+ },
+ {
+  "case": "detalles-repo",
+  "run": 3,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.652
+ },
+ {
+  "case": "detalles-repo",
+  "run": 4,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.552
+ },
+ {
+  "case": "detalles-repo",
+  "run": 5,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.571
+ },
+ {
+  "case": "detalles-repo",
+  "run": 6,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.615
+ },
+ {
+  "case": "detalles-repo",
+  "run": 7,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.602
+ },
+ {
+  "case": "detalles-repo",
+  "run": 8,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.532
+ },
+ {
+  "case": "detalles-repo",
+  "run": 9,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "langchain-ai/langgraph"
+  },
+  "seconds": 0.491
+ },
+ {
+  "case": "leer-readme",
+  "run": 0,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.625
+ },
+ {
+  "case": "leer-readme",
+  "run": 1,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.591
+ },
+ {
+  "case": "leer-readme",
+  "run": 2,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.541
+ },
+ {
+  "case": "leer-readme",
+  "run": 3,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.572
+ },
+ {
+  "case": "leer-readme",
+  "run": 4,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.747
+ },
+ {
+  "case": "leer-readme",
+  "run": 5,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.621
+ },
+ {
+  "case": "leer-readme",
+  "run": 6,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.822
+ },
+ {
+  "case": "leer-readme",
+  "run": 7,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.802
+ },
+ {
+  "case": "leer-readme",
+  "run": 8,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.596
+ },
+ {
+  "case": "leer-readme",
+  "run": 9,
+  "got_tool": "read_readme",
+  "args": {
+   "repo": "run-llama/llama_index"
+  },
+  "seconds": 0.585
+ },
+ {
+  "case": "comparar",
+  "run": 0,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.736
+ },
+ {
+  "case": "comparar",
+  "run": 1,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.867
+ },
+ {
+  "case": "comparar",
+  "run": 2,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.817
+ },
+ {
+  "case": "comparar",
+  "run": 3,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.583
+ },
+ {
+  "case": "comparar",
+  "run": 4,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.739
+ },
+ {
+  "case": "comparar",
+  "run": 5,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.83
+ },
+ {
+  "case": "comparar",
+  "run": 6,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.82
+ },
+ {
+  "case": "comparar",
+  "run": 7,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.656
+ },
+ {
+  "case": "comparar",
+  "run": 8,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.677
+ },
+ {
+  "case": "comparar",
+  "run": 9,
+  "got_tool": "compare",
+  "args": {
+   "repos": [
+    "chroma-core/chroma",
+    "qdrant/qdrant",
+    "weaviate/weaviate"
+   ]
+  },
+  "seconds": 0.714
+ },
+ {
+  "case": "saludo",
+  "run": 0,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.591
+ },
+ {
+  "case": "saludo",
+  "run": 1,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.638
+ },
+ {
+  "case": "saludo",
+  "run": 2,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.614
+ },
+ {
+  "case": "saludo",
+  "run": 3,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.514
+ },
+ {
+  "case": "saludo",
+  "run": 4,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.611
+ },
+ {
+  "case": "saludo",
+  "run": 5,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.52
+ },
+ {
+  "case": "saludo",
+  "run": 6,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.506
+ },
+ {
+  "case": "saludo",
+  "run": 7,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.582
+ },
+ {
+  "case": "saludo",
+  "run": 8,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.543
+ },
+ {
+  "case": "saludo",
+  "run": 9,
+  "got_tool": null,
+  "args": {},
+  "seconds": 0.607
+ },
+ {
+  "case": "concepto-caf",
+  "run": 0,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "facebook/react"
+  },
+  "seconds": 0.872
+ },
+ {
+  "case": "concepto-caf",
+  "run": 1,
+  "got_tool": null,
+  "args": {},
+  "seconds": 1.798
+ },
+ {
+  "case": "concepto-caf",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "CAF"
+   ],
+   "request": "buscar repos que mencionen CAF metric",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.761
+ },
+ {
+  "case": "concepto-caf",
+  "run": 3,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "facebook/react"
+  },
+  "seconds": 1.311
+ },
+ {
+  "case": "concepto-caf",
+  "run": 4,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "pytorch/pytorch"
+  },
+  "seconds": 1.322
+ },
+ {
+  "case": "concepto-caf",
+  "run": 5,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "pandas-dev/pandas"
+  },
+  "seconds": 1.007
+ },
+ {
+  "case": "concepto-caf",
+  "run": 6,
+  "got_tool": null,
+  "args": {},
+  "seconds": 1.563
+ },
+ {
+  "case": "concepto-caf",
+  "run": 7,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "radar-research/radar"
+  },
+  "seconds": 0.768
+ },
+ {
+  "case": "concepto-caf",
+  "run": 8,
+  "got_tool": "repo_details",
+  "args": {
+   "repo": "microsoft/vscode"
+  },
+  "seconds": 1.382
+ },
+ {
+  "case": "concepto-caf",
+  "run": 9,
+  "got_tool": null,
+  "args": {},
+  "seconds": 1.419
+ },
+ {
+  "case": "sin-guardar",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt toolkit",
+    "prompt generation",
+    "topic:prompt-engineering"
+   ],
+   "request": "search for prompt engineering tools",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.938
+ },
+ {
+  "case": "sin-guardar",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt engineering tool",
+    "prompt engineering library",
+    "prompt engineering framework",
+    "prompt engineering utilities"
+   ],
+   "request": "Search for prompt engineering tools",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.922
+ },
+ {
+  "case": "sin-guardar",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt design",
+    "prompt templates",
+    "prompt utils",
+    "prompt evaluation"
+   ],
+   "request": "buscar herramientas de prompt engineering en GitHub",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.174
+ },
+ {
+  "case": "sin-guardar",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt engineering tool",
+    "prompt engineering library"
+   ],
+   "request": "Buscar herramientas de prompt engineering",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.046
+ },
+ {
+  "case": "sin-guardar",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt design",
+    "prompt optimization",
+    "prompt tool"
+   ],
+   "request": "buscar herramientas de prompt engineering",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.186
+ },
+ {
+  "case": "sin-guardar",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt engineering tool",
+    "prompt engineering library"
+   ],
+   "request": "Buscar herramientas de prompt engineering en GitHub",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.201
+ },
+ {
+  "case": "sin-guardar",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt design",
+    "prompt utils"
+   ],
+   "request": "Search for open source prompt engineering tools on GitHub",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.639
+ },
+ {
+  "case": "sin-guardar",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt design",
+    "prompt optimizer",
+    "topic:prompt-engineering"
+   ],
+   "request": "Search for open source GitHub repositories about prompt engineering.",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.13
+ },
+ {
+  "case": "sin-guardar",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt engineering tool",
+    "prompt engineering library",
+    "prompt engineering framework",
+    "prompt engineering utility"
+   ],
+   "request": "Buscar herramientas de prompt engineering en GitHub",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.067
+ },
+ {
+  "case": "sin-guardar",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "prompt engineering",
+    "prompt design",
+    "prompt toolkit",
+    "prompt library",
+    "prompt framework"
+   ],
+   "request": "Buscar herramientas de prompt engineering en GitHub",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.925
+ },
+ {
+  "case": "en-new-agents",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code assistant",
+    "AI coding",
+    "code generation agent",
+    "coding bot"
+   ],
+   "request": "Buscar repositorios de coding agents recientes",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.871
+ },
+ {
+  "case": "en-new-agents",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code generation agent",
+    "programming agent",
+    "ai coding assistant",
+    "coding assistant"
+   ],
+   "request": "open source coding agents",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.126
+ },
+ {
+  "case": "en-new-agents",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code assistant",
+    "programming agent",
+    "AI coding",
+    "software developer agent"
+   ],
+   "request": "Find recent open source coding agents, sorted by stars gained in last 30 days",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.922
+ },
+ {
+  "case": "en-new-agents",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code generation",
+    "assistant code"
+   ],
+   "request": "Find recent open source coding agents",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.845
+ },
+ {
+  "case": "en-new-agents",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code agent",
+    "AI coding",
+    "autonomous coding",
+    "agentic code"
+   ],
+   "request": "Find recent open source coding agents, sorted by stars gained in last 30 days",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 0.998
+ },
+ {
+  "case": "en-new-agents",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code generation",
+    "AI coding assistant"
+   ],
+   "request": "open source coding agents recent stars",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.024
+ },
+ {
+  "case": "en-new-agents",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code assistant",
+    "programming agent",
+    "AI code generation",
+    "code automation"
+   ],
+   "request": "open source coding agents",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.229
+ },
+ {
+  "case": "en-new-agents",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code assistant",
+    "code generation",
+    "AI coding",
+    "topic:agents"
+   ],
+   "request": "What's new in open source coding agents?",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.126
+ },
+ {
+  "case": "en-new-agents",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code generation agent",
+    "AI coding assistant",
+    "AI coding agent"
+   ],
+   "request": "What's new in open source coding agents?",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.023
+ },
+ {
+  "case": "en-new-agents",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "coding agent",
+    "code assistant",
+    "programming agent"
+   ],
+   "request": "What's new in open source coding agents?",
+   "requirements": [],
+   "sort": "stars_30d"
+  },
+  "seconds": 1.025
+ },
+ {
+  "case": "en-production",
+  "run": 0,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway",
+    "LLM client",
+    "LLM library",
+    "language model gateway",
+    "topic:llm"
+   ],
+   "request": "Find LLM gateway libraries in Python >=3.11, sorted by dependents (most used in production).",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.433
+ },
+ {
+  "case": "en-production",
+  "run": 1,
+  "got_tool": "search_repos",
+  "args": {
+   "queries": [
+    "LLM gateway language:python",
+    "LLM wrapper language:python",
+    "llm-api language:python"
+   ],
+   "min_stars": null,
+   "pushed_within_days": null,
+   "request": "LLM gateway libraries in Python, used in production, Python 3.11+",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.23
+ },
+ {
+  "case": "en-production",
+  "run": 2,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway language:Python",
+    "LLM client language:Python",
+    "LLM wrapper language:Python"
+   ],
+   "request": "Find LLM gateway libraries used in production, Python 3.11+",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.945
+ },
+ {
+  "case": "en-production",
+  "run": 3,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway",
+    "LLM proxy",
+    "LLM bridge"
+   ],
+   "request": "LLM gateway libraries most used in production Python 3.11+",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.434
+ },
+ {
+  "case": "en-production",
+  "run": 4,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway python",
+    "LLM API python",
+    "LLM server python"
+   ],
+   "request": "Which LLM gateway libraries are most used in production? Python 3.11 at least.",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.025
+ },
+ {
+  "case": "en-production",
+  "run": 5,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm gateway",
+    "llm client",
+    "llm proxy"
+   ],
+   "request": "LLM gateway libraries for Python 3.11+, most used in production",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.646
+ },
+ {
+  "case": "en-production",
+  "run": 6,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway python",
+    "LLM API client",
+    "LLM wrapper python",
+    "language model gateway",
+    "LLM proxy"
+   ],
+   "request": "Find most used LLM gateway libraries in production, Python >=3.11",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.424
+ },
+ {
+  "case": "en-production",
+  "run": 7,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "llm gateway",
+    "llm api wrapper",
+    "llm client"
+   ],
+   "request": "LLM gateway libraries used in production, Python 3.11+",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 0.934
+ },
+ {
+  "case": "en-production",
+  "run": 8,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway",
+    "LLM proxy",
+    "LLM serving"
+   ],
+   "request": "Find LLM gateway libraries in Python, used in production, Python >=3.11",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.01
+ },
+ {
+  "case": "en-production",
+  "run": 9,
+  "got_tool": "search_repos",
+  "args": {
+   "min_stars": null,
+   "pushed_within_days": null,
+   "queries": [
+    "LLM gateway language:python",
+    "LLM proxy language:python",
+    "LLM API gateway language:python",
+    "LLM server language:python",
+    "LLM gateway library language:python"
+   ],
+   "request": "Find most used LLM gateway libraries in production, Python 3.11+",
+   "requirements": [
+    "python>=3.11"
+   ],
+   "sort": "dependents"
+  },
+  "seconds": 1.641
+ }
+]

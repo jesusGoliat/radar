@@ -27,7 +27,7 @@ class Settings:
     github_token: str | None
     data_dir: Path
     llm: dict[str, LLMRole] = field(default_factory=dict)
-    deep_dive_enabled: bool = False
+    deep_dive_enabled: bool = True
     http_concurrency: int = 4
 
     def role(self, name: str) -> LLMRole:
@@ -42,7 +42,7 @@ def load_settings(config_path: str | Path | None = None, *, dotenv: bool = True)
 
     `radar.yml`:
         data_dir: radar-data
-        deep_dive: false
+        deep_dive: true   # RADAR_DEEP_DIVE=0 la desactiva
         llm:
           chat:  {base_url: ..., api_key_env: OLLAMA_TOKEN, model: gpt-oss:120b}
           cards: {...}
@@ -59,7 +59,7 @@ def load_settings(config_path: str | Path | None = None, *, dotenv: bool = True)
         raw = (cfg.get("llm") or {}).get(role) or {}
         roles[role] = LLMRole(**{k: str(v) for k, v in raw.items() if k in ("base_url", "api_key_env", "model")})
     data_dir = Path(os.environ.get("RADAR_DATA_DIR") or cfg.get("data_dir") or "radar-data")
-    deep = os.environ.get("RADAR_DEEP_DIVE", str(cfg.get("deep_dive", False))).lower() in ("1", "true", "yes")
+    deep = os.environ.get("RADAR_DEEP_DIVE", str(cfg.get("deep_dive", True))).lower() in ("1", "true", "yes")
     return Settings(
         github_token=os.environ.get("RADAR_GITHUB_TOKEN") or os.environ.get("GITHUB_TOKEN") or None,
         data_dir=data_dir,

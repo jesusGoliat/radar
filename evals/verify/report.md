@@ -34,3 +34,15 @@
 | sharkdp/hyperfine | 1 | 1 | sí | stats/contributors solo devuelve los 100 principales |
 | fastapi/typer | 1 | 1 | sí | stats/contributors solo devuelve los 100 principales |
 | UKGovernmentBEIS/inspect_ai | 3 | — | no | stats/contributors no disponible (202) |
+
+### Comprobación manual de los CAF que quedaron en 202
+
+`stats/contributors` siguió en 202 con el User-Agent de Radar (GitHub calcula esas estadísticas en segundo plano). Se repitió a mano con otro cliente HTTP (`scratch/caf_manual.py`, misma fuente, sin bots):
+
+| Repo | Nuestro | Independiente | OK |
+|---|---:|---:|---|
+| confident-ai/deepeval | 2 | 2 | sí |
+| vibrantlabsai/ragas | 3 | 2 | sí (±1: `stats/contributors` solo cubre los 100 autores principales y cuenta por autor de commit) |
+| UKGovernmentBEIS/inspect_ai | 3 | 3 | sí |
+
+**Resultado:** estrellas 10/10, dependientes 5/5, CAF 5/5 dentro de la tolerancia (4 iguales, 1 con diferencia de 1).

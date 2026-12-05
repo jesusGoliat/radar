@@ -232,7 +232,10 @@ def to_record(row: RepoRow, week: str, now: datetime) -> MetricsRecord:
     )
 
 
-def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None) -> ResearchResult:
+def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None, persist: bool = True) -> ResearchResult:
+    """Ejecuta la investigación. Siempre guarda la caché compartida por repo y semana (stars.json, fichas,
+    weeks/*.jsonl); con persist=False no guarda la investigación (config, candidatos, resultado): lo usa el chat
+    antes de que el usuario confirme."""
     sort = sort or cfg.default_sort
     week = iso_week(deps.now)
     deps.progress(f"buscando con {len(cfg.queries)} consultas")
@@ -254,10 +257,11 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
     rows = sort_rows(rows, sort)
 
     deps.store.upsert_week(week, [to_record(r, week, deps.now) for r in rows])
-    deps.store.save_candidates(
-        cfg.slug,
-        [{"repo": r.repo, "sources": r.sources, "finalist": r.finalist, "week": week} for r in rows],
-    )
+    if persist:
+        deps.store.save_candidates(
+            cfg.slug,
+            [{"repo": r.repo, "sources": r.sources, "finalist": r.finalist, "week": week} for r in rows],
+        )
     usage = deps.gh.usage.snapshot()
     usage.update({k: v for k, v in deps.eco.usage.snapshot().items()})
     funnel = {
@@ -278,6 +282,7 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
         sort=sort,
         api_usage=usage,
     )
-    deps.store.save_config(cfg)
-    deps.store.save_result(result)
+    if persist:
+        deps.store.save_config(cfg)
+        deps.store.save_result(result)
     return result
