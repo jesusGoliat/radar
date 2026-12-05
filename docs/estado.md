@@ -4,7 +4,7 @@ Leer junto con `docs/plan.md`, `docs/decisiones.md` y `docs/pendientes.md`.
 
 ## Hecho
 - **v0.1 (fusionada a main):** CLI `radar research`, métricas, filtros, fichas, informe; evaluación live+offline de 5 temas (`evals/results_offline.md`, recall_desc medio 0.68); verificación de métricas pasada (`evals/verify/report.md`).
-- **v0.2 (rama `v0.2`, sin fusionar):** dashboard, novedades, issue, validación del artefacto, requisitos. `jesusGoliat/mi-radar` creado (Pages, secret `OLLAMA_API_KEY`, rama `data`). Ejecución 47543309245: 4 jobs en verde; dashboard en https://jesusgoliat.github.io/mi-radar/. Segunda ejecución lanzada al pausar.
+- **v0.2 (rama `v0.2`, sin fusionar):** dashboard, novedades, issue, validación del artefacto, requisitos. `jesusGoliat/mi-radar` creado (Pages, secret `OLLAMA_API_KEY`, rama `data`). Ejecución 47543309245: 4 jobs en verde; dashboard en https://jesusgoliat.github.io/mi-radar/. Segunda ejecución (47543608629): 4 jobs en verde, sin novedades (misma semana) → sin issue; consumo 32 core gracias a la caché por repo y semana.
 - **v0.3 (en la rama `v0.2`):** bucle del agente, 8 herramientas, acciones con confirmación, app Streamlit y `radar chat --console`; tests offline en verde.
 
 ## Siguiente
