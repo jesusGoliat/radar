@@ -335,6 +335,22 @@ def notify(
         _err(f"{slug}: issue #{number}")
 
 
+@app.command()
+def chat(
+    console: Annotated[bool, typer.Option("--console", help="Chat en la terminal en vez de la app web")] = False,
+) -> None:
+    """Abre el chat de Radar (app Streamlit; con --console, en la terminal)."""
+    if console:
+        from radar.app import run_console
+
+        run_console()
+        return
+    import subprocess
+
+    app_path = Path(__file__).with_name("app.py")
+    raise typer.Exit(subprocess.call([sys.executable, "-m", "streamlit", "run", str(app_path)]))
+
+
 def _sort_key(value: str) -> SortKey:
     return value  # type: ignore[return-value]
 
