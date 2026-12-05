@@ -1,0 +1,362 @@
+[
+ {
+  "name": "hyperfine",
+  "ecosystem": "cargo",
+  "dependent_packages_count": 3,
+  "dependent_repos_count": 2,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://crates.io/crates/hyperfine/",
+  "purl": "pkg:cargo/hyperfine"
+ },
+ {
+  "name": "hyperfine-zsh-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.18/community/x86_64/hyperfine-zsh-completion",
+  "purl": "pkg:apk/alpine/hyperfine-zsh-completion?arch=x86_64&distro=alpine-3.18"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.17/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.17"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.18/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.18"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "nixpkgs",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://search.nixos.org/packages?channel=23.05&query=hyperfine",
+  "purl": "pkg:nix/hyperfine?channel=23.05&repository_url=https://channels.nixos.org/nixos-23.05"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.15/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.15"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.16/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.16"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.15/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.15"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.20/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.20"
+ },
+ {
+  "name": "hyperfine-doc",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.18/community/x86_64/hyperfine-doc",
+  "purl": "pkg:apk/alpine/hyperfine-doc?arch=x86_64&distro=alpine-3.18"
+ },
+ {
+  "name": "hyperfine-zsh-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.22/community/x86_64/hyperfine-zsh-completion",
+  "purl": "pkg:apk/alpine/hyperfine-zsh-completion?arch=x86_64&distro=alpine-3.22"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/edge/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-edge"
+ },
+ {
+  "name": "benchmarks/hyperfine",
+  "ecosystem": "openbsd",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/benchmarks/hyperfine/",
+  "purl": "pkg:openbsd/benchmarks/hyperfine?arch=amd64&repository_url=https://cdn.openbsd.org/pub/OpenBSD/8.0/packages/amd64"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.20/community/x86_64/hyperfine",
+  "purl": "pkg:apk/alpine/hyperfine?arch=x86_64&distro=alpine-3.20"
+ },
+ {
+  "name": "hyperfine-zsh-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.13/community/x86_64/hyperfine-zsh-completion",
+  "purl": "pkg:apk/alpine/hyperfine-zsh-completion?arch=x86_64&distro=alpine-3.13"
+ },
+ {
+  "name": "hyperfine-doc",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.13/community/x86_64/hyperfine-doc",
+  "purl": "pkg:apk/alpine/hyperfine-doc?arch=x86_64&distro=alpine-3.13"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.14/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.14"
+ },
+ {
+  "name": "hyperfine-doc",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.17/community/x86_64/hyperfine-doc",
+  "purl": "pkg:apk/alpine/hyperfine-doc?arch=x86_64&distro=alpine-3.17"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.22/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.22"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.20/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.20"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.14/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.14"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.17/community/x86_64/hyperfine",
+  "purl": "pkg:apk/alpine/hyperfine?arch=x86_64&distro=alpine-3.17"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.21/community/x86_64/hyperfine",
+  "purl": "pkg:apk/alpine/hyperfine?arch=x86_64&distro=alpine-3.21"
+ },
+ {
+  "name": "rust-hyperfine",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://launchpad.net/ubuntu/+source/rust-hyperfine",
+  "purl": "pkg:deb/ubuntu/rust-hyperfine?arch=source&distro=ubuntu-23.10&repository_url=https://launchpad.net/ubuntu/mantic"
+ },
+ {
+  "name": "benchmarks/hyperfine",
+  "ecosystem": "pkgsrc",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgsrc.se/benchmarks/hyperfine",
+  "purl": "pkg:pkgsrc/benchmarks/hyperfine?arch=x86_64&os=NetBSD"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "nixpkgs",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://search.nixos.org/packages?channel=23.11&query=hyperfine",
+  "purl": "pkg:nix/hyperfine?channel=23.11&repository_url=https://channels.nixos.org/nixos-23.11"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "nixpkgs",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://search.nixos.org/packages?channel=unstable&query=hyperfine",
+  "purl": "pkg:nix/hyperfine?channel=unstable"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "freebsd",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://www.freshports.org/benchmarks/hyperfine/",
+  "purl": "pkg:freebsd/benchmarks/hyperfine?abi=FreeBSD:14:amd64"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.17/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.17"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "conda",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 1,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://anaconda.org/conda-forge/hyperfine",
+  "purl": "pkg:conda/hyperfine?repository_url=https://conda-forge.org"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "homebrew",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 176,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://formulae.brew.sh/formula/hyperfine",
+  "purl": "pkg:brew/hyperfine"
+ },
+ {
+  "name": "hyperfine-doc",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.14/community/x86_64/hyperfine-doc",
+  "purl": "pkg:apk/alpine/hyperfine-doc?arch=x86_64&distro=alpine-3.14"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.19/community/x86_64/hyperfine",
+  "purl": "pkg:apk/alpine/hyperfine?arch=x86_64&distro=alpine-3.19"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.21/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.21"
+ },
+ {
+  "name": "hyperfine-zsh-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.24/community/x86_64/hyperfine-zsh-completion",
+  "purl": "pkg:apk/alpine/hyperfine-zsh-completion?arch=x86_64&distro=alpine-3.24"
+ },
+ {
+  "name": "hyperfine",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.24/community/x86_64/hyperfine",
+  "purl": "pkg:apk/alpine/hyperfine?arch=x86_64&distro=alpine-3.24"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.22/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.22"
+ },
+ {
+  "name": "hyperfine-bash-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.13/community/x86_64/hyperfine-bash-completion",
+  "purl": "pkg:apk/alpine/hyperfine-bash-completion?arch=x86_64&distro=alpine-3.13"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.24/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.24"
+ },
+ {
+  "name": "hyperfine-fish-completion",
+  "ecosystem": "alpine",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/sharkdp/hyperfine",
+  "registry_url": "https://pkgs.alpinelinux.org/package/v3.23/community/x86_64/hyperfine-fish-completion",
+  "purl": "pkg:apk/alpine/hyperfine-fish-completion?arch=x86_64&distro=alpine-3.23"
+ }
+]

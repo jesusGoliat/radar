@@ -1,0 +1,317 @@
+[
+ {
+  "name": "flask",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 2451,
+  "dependent_repos_count": 119058,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/flask/",
+  "purl": "pkg:pypi/flask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "conda",
+  "dependent_packages_count": 227,
+  "dependent_repos_count": 829,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://anaconda.org/conda-forge/flask",
+  "purl": "pkg:conda/flask?repository_url=https://conda-forge.org"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "conda",
+  "dependent_packages_count": 15,
+  "dependent_repos_count": 829,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://anaconda.org/anaconda/flask",
+  "purl": "pkg:conda/flask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "debian",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://tracker.debian.org/pkg/flask",
+  "purl": "pkg:deb/debian/flask?arch=source&distro=debian-11&repository_url=https://packages.debian.org/bullseye"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-22.10&repository_url=https://launchpad.net/ubuntu/kinetic"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-21.10&repository_url=https://launchpad.net/ubuntu/impish"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/modules/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-20.10&repository_url=https://launchpad.net/ubuntu/groovy"
+ },
+ {
+  "name": "quickwebbasicauth",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/quickwebbasicauth/",
+  "purl": "pkg:pypi/quickwebbasicauth"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-23.10&repository_url=https://launchpad.net/ubuntu/mantic"
+ },
+ {
+  "name": "github.com/Pallets/flask",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/Pallets/flask",
+  "registry_url": "https://pkg.go.dev/github.com/Pallets/flask",
+  "purl": "pkg:golang/github.com/Pallets/flask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-22.04&repository_url=https://launchpad.net/ubuntu/jammy"
+ },
+ {
+  "name": "github.com/pallets/Flask",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/Flask",
+  "registry_url": "https://pkg.go.dev/github.com/pallets/Flask",
+  "purl": "pkg:golang/github.com/pallets/Flask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/modules/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-20.04&repository_url=https://launchpad.net/ubuntu/focal"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-23.04&repository_url=https://launchpad.net/ubuntu/lunar"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "debian",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/modules/flask",
+  "registry_url": "https://tracker.debian.org/pkg/flask",
+  "purl": "pkg:deb/debian/flask?arch=source&distro=debian-10&repository_url=https://packages.debian.org/buster"
+ },
+ {
+  "name": "fkask",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/fkask/",
+  "purl": "pkg:pypi/fkask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-26.10&repository_url=https://launchpad.net/ubuntu/stonking"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-21.04&repository_url=https://launchpad.net/ubuntu/hirsute"
+ },
+ {
+  "name": "github.com/PALLETS/FLASK",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/PALLETS/FLASK",
+  "registry_url": "https://pkg.go.dev/github.com/PALLETS/FLASK",
+  "purl": "pkg:golang/github.com/PALLETS/FLASK"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "debian",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://tracker.debian.org/pkg/flask",
+  "purl": "pkg:deb/debian/flask?arch=source&distro=debian-13&repository_url=https://packages.debian.org/trixie"
+ },
+ {
+  "name": "falask",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/falask/",
+  "purl": "pkg:pypi/falask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-24.10&repository_url=https://launchpad.net/ubuntu/oracular"
+ },
+ {
+  "name": "github.com/pallets/flask",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pkg.go.dev/github.com/pallets/flask",
+  "purl": "pkg:golang/github.com/pallets/flask"
+ },
+ {
+  "name": "flasl",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/flasl/",
+  "purl": "pkg:pypi/flasl"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-26.04&repository_url=https://launchpad.net/ubuntu/resolute"
+ },
+ {
+  "name": "fflask",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/fflask/",
+  "purl": "pkg:pypi/fflask"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-25.10&repository_url=https://launchpad.net/ubuntu/questing"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-24.04"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "ubuntu",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://launchpad.net/ubuntu/+source/flask",
+  "purl": "pkg:deb/ubuntu/flask?arch=source&distro=ubuntu-25.04&repository_url=https://launchpad.net/ubuntu/plucky"
+ },
+ {
+  "name": "f-ask",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 1,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/f-ask/",
+  "purl": "pkg:pypi/f-ask"
+ },
+ {
+  "name": "dirtrav",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/dirtrav/",
+  "purl": "pkg:pypi/dirtrav"
+ },
+ {
+  "name": "github.com/Pallets/Flask",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/Pallets/Flask",
+  "registry_url": "https://pkg.go.dev/github.com/Pallets/Flask",
+  "purl": "pkg:golang/github.com/Pallets/Flask"
+ },
+ {
+  "name": "olo-devopsowo-lab7",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/olo-devopsowo-lab7/",
+  "purl": "pkg:pypi/olo-devopsowo-lab7"
+ },
+ {
+  "name": "flask",
+  "ecosystem": "debian",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://salsa.debian.org/python-team/packages/flask",
+  "registry_url": "https://tracker.debian.org/pkg/flask",
+  "purl": "pkg:deb/debian/flask?arch=source&distro=debian-12"
+ },
+ {
+  "name": "flask-mirror-upstream",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/pallets/flask",
+  "registry_url": "https://pypi.org/project/flask-mirror-upstream/",
+  "purl": "pkg:pypi/flask-mirror-upstream"
+ }
+]

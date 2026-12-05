@@ -1,0 +1,47 @@
+[
+ {
+  "name": "deepeval",
+  "ecosystem": "pypi",
+  "dependent_packages_count": 7,
+  "dependent_repos_count": 1,
+  "repository_url": "https://github.com/confident-ai/deepeval",
+  "registry_url": "https://pypi.org/project/deepeval/",
+  "purl": "pkg:pypi/deepeval"
+ },
+ {
+  "name": "deepeval",
+  "ecosystem": "conda",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/confident-ai/deepeval",
+  "registry_url": "https://anaconda.org/anaconda/deepeval",
+  "purl": "pkg:conda/deepeval"
+ },
+ {
+  "name": "github.com/confident-ai/deepeval",
+  "ecosystem": "go",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/confident-ai/deepeval",
+  "registry_url": "https://pkg.go.dev/github.com/confident-ai/deepeval",
+  "purl": "pkg:golang/github.com/confident-ai/deepeval"
+ },
+ {
+  "name": "deepeval",
+  "ecosystem": "npm",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/confident-ai/deepeval",
+  "registry_url": "https://www.npmjs.com/package/deepeval",
+  "purl": "pkg:npm/deepeval"
+ },
+ {
+  "name": "deepeval-ts",
+  "ecosystem": "npm",
+  "dependent_packages_count": 0,
+  "dependent_repos_count": 0,
+  "repository_url": "https://github.com/confident-ai/deepeval",
+  "registry_url": "https://www.npmjs.com/package/deepeval-ts",
+  "purl": "pkg:npm/deepeval-ts"
+ }
+]

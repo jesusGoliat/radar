@@ -1,0 +1,455 @@
+{
+ "total_count": 23,
+ "incomplete_results": false,
+ "items": [
+  {
+   "full_name": "confident-ai/deepeval",
+   "stargazers_count": 19908,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T21:34:49Z",
+   "description": "The LLM Evaluation Framework",
+   "topics": [
+    "evaluation-framework",
+    "evaluation-metrics",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-evaluation-metrics",
+    "python"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "modelscope/evalscope",
+   "stargazers_count": 3775,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T09:16:57Z",
+   "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
+   "topics": [
+    "evaluation",
+    "llm",
+    "performance",
+    "rag",
+    "vlm"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "strands-agents/evals",
+   "stargazers_count": 273,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T17:17:08Z",
+   "description": "A comprehensive evaluation framework for AI agents and LLM applications.",
+   "topics": [
+    "agentic",
+    "agentic-ai",
+    "ai",
+    "evaluation",
+    "machine-learning",
+    "python",
+    "strands-agents"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "agentscope-ai/OpenJudge",
+   "stargazers_count": 1139,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T07:39:56Z",
+   "description": "OpenJudge: A Unified Framework for Holistic Evaluation and Quality Rewards",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "ai-agent",
+    "alignment",
+    "evaluation",
+    "grader",
+    "llm",
+    "reward",
+    "reward-model",
+    "rlhf",
+    "skill-md",
+    "skills"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "stanford-crfm/helm",
+   "stargazers_count": 2986,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-09-01T01:33:19Z",
+   "description": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.",
+   "topics": [],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "sarvamai/llm_intent_entity",
+   "stargazers_count": 66,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-12T18:20:54Z",
+   "description": "LLM-Eval framework for evaluating performance of ASR models",
+   "topics": [],
+   "license": null
+  },
+  {
+   "full_name": "RouteWorks/RouterArena",
+   "stargazers_count": 162,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-16T19:07:21Z",
+   "description": "RouterArena: An open framework for evaluating LLM routers with standardized datasets, metrics, an automated framework, and a live leaderboard.",
+   "topics": [
+    "arena",
+    "llm",
+    "llm-router",
+    "llm-routing",
+    "multi-agent",
+    "multi-agent-systems",
+    "router-benchmark",
+    "router-evaluation",
+    "router-leaderboard",
+    "routing"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "vishwanathakuthota/openvals",
+   "stargazers_count": 62,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-28T04:50:46Z",
+   "description": "Open-source AI model evaluation and benchmarking framework for LLMs (OpenAI, Ollama, Claude, Gemini)",
+   "topics": [
+    "ai-agents",
+    "ai-evaluation",
+    "ai-evaluation-framework",
+    "ai-quality",
+    "ai-reliability",
+    "ai-safety",
+    "ai-testing",
+    "calude",
+    "gemini",
+    "llm-benchmarking",
+    "llm-tools",
+    "machine-learning",
+    "ollama",
+    "openai",
+    "vishwanath-akuthota"
+   ],
+   "license": {
+    "spdx_id": "NOASSERTION"
+   }
+  },
+  {
+   "full_name": "Aleph-Alpha-Research/eval-framework",
+   "stargazers_count": 50,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-05T04:12:07Z",
+   "description": "Comprehensive LLM evaluation at scale: A production-ready framework for evaluating large language models across multiple benchmarks.",
+   "topics": [],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "ai-twinkle/Eval",
+   "stargazers_count": 119,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-09-15T15:14:07Z",
+   "description": "High-performance LLM evaluation framework with parallel API calls — up to 17× faster than sequential tools. Supports box, math, and logit-based evaluation.",
+   "topics": [
+    "eval",
+    "evaluation",
+    "llm"
+   ],
+   "license": {
+    "spdx_id": "MIT"
+   }
+  },
+  {
+   "full_name": "OpenBMB/UltraEval-Audio",
+   "stargazers_count": 334,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-24T03:40:02Z",
+   "description": "Your faithful, impartial partner for audio evaluation — know yourself, know your rivals. 真实评测，知己知彼。A unified benchmark framework for ASR/TTS/Audio Codec/audio LLM evaluation",
+   "topics": [
+    "asr",
+    "audio-codec",
+    "benchmark",
+    "evaluation",
+    "llm-evaluation",
+    "speech-recognition",
+    "speech-to-speech",
+    "speech-to-text",
+    "tts",
+    "voice-cloning"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "AliJ026/trace",
+   "stargazers_count": 50,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-10-29T18:57:08Z",
+   "description": "A deterministic telemetry framework for evaluating oversight-sensitive behavior in LLM agents.",
+   "topics": [],
+   "license": {
+    "spdx_id": "MIT"
+   }
+  },
+  {
+   "full_name": "CarlWangChina/QwenFeat-Vocal-Score",
+   "stargazers_count": 202,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-08-19T15:44:18Z",
+   "description": "VocalVerse: A powerful vocal evaluation framework powered by the Qwen LLMs",
+   "topics": [],
+   "license": {
+    "spdx_id": "NOASSERTION"
+   }
+  },
+  {
+   "full_name": "microsoft/eureka-ml-insights",
+   "stargazers_count": 187,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T09:25:31Z",
+   "description": "A framework for standardizing evaluations of large foundation models, beyond single-score reporting and rankings.",
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "evaluation-framework",
+    "llm",
+    "machine-learning",
+    "mllm"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "agentevals-dev/agentevals",
+   "stargazers_count": 172,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-01T15:28:38Z",
+   "description": "agentevals is a framework-agnostic evaluations solution based on OpenTelemetry traces",
+   "topics": [
+    "agentevals",
+    "agents",
+    "evals",
+    "evaluation",
+    "genai",
+    "llm",
+    "llm-as-judge",
+    "opentelemetry",
+    "otel",
+    "tracing"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "awslabs/uaef",
+   "stargazers_count": 201,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-25T21:46:46Z",
+   "description": "Universal Agent Evaluation Framework (UAEF) is a framework-agnostic evaluation system for AI agents. Invoke any agent and score it on multiple metrics spanning tool calling, response quality, safety, performance, and reasoning. Track experiments against baselines, catch regressions automatically, and get LLM-generated insights.",
+   "topics": [
+    "agent",
+    "agentcore",
+    "agentic-ai",
+    "agents",
+    "aws",
+    "deepeval",
+    "eval",
+    "evals",
+    "evaluation",
+    "evaluation-framework",
+    "evaluation-metrics",
+    "evaluator",
+    "experiment-tracking",
+    "generative-ai",
+    "langgraph",
+    "llm-as-a-judge",
+    "llm-evaluation",
+    "ragas",
+    "ragas-evaluation",
+    "responsible-ai"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "traccia-ai/traccia-py",
+   "stargazers_count": 146,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-11-27T20:17:26Z",
+   "description": "OpenTelemetry-native SDK for AI agent observability, tracing, evaluation, debugging, governance, and runtime policy enforcement. Framework-agnostic and built for OpenAI Agents, LangGraph, CrewAI, and LLM applications in production.",
+   "topics": [
+    "agent",
+    "agent-debugging",
+    "agent-governance",
+    "agent-governance-autonomous-systems",
+    "agent-monitoring",
+    "agent-monitoring-policy-engine",
+    "agent-optimization",
+    "agent-policies",
+    "agentic-ai",
+    "ai",
+    "observability"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "microsoft/thinkingbox",
+   "stargazers_count": 125,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-10-15T20:22:28Z",
+   "description": "thinkingbox is a framework for defining tool as MCP servers, running LLM agents against them, and evaluating agent behavior — for offline training-data generation, reinforcement-learning training loops, and model evaluation.",
+   "topics": [],
+   "license": {
+    "spdx_id": "MIT"
+   }
+  },
+  {
+   "full_name": "NuGuardAI/nuguard",
+   "stargazers_count": 73,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-04T20:14:46Z",
+   "description": "AI red-teaming tool and LLM security framework to evaluate agentic AI applications. Tests prompt injections, handles vulnerability assessment, SBOM generation, and static analysis.",
+   "topics": [
+    "adversarial-machine-learning",
+    "agentic-ai",
+    "ai-agents",
+    "ai-red-team-tool",
+    "ai-red-teaming",
+    "ai-security",
+    "ai-tools",
+    "generative-ai",
+    "llm-security",
+    "mcp",
+    "mcp-server",
+    "owasp",
+    "pentest",
+    "prompt-injections",
+    "sbom",
+    "sbom-generator",
+    "static-analysis",
+    "vulnerability-assessment"
+   ],
+   "license": {
+    "spdx_id": "NOASSERTION"
+   }
+  },
+  {
+   "full_name": "evalaiqa/Eval-ai-library",
+   "stargazers_count": 61,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-12-02T08:03:32Z",
+   "description": "Comprehensive AI Model Evaluation Framework with advanced techniques including Temperature-Controlled Verdict Aggregation via Generalized Power Mean. Support for multiple LLM providers and 15+ evaluation metrics for RAG systems and AI agents.",
+   "topics": [
+    "ai-evaluation",
+    "ai-evaluation-framework",
+    "ai-evaluation-metrics",
+    "ai-evaluation-tools",
+    "aieval",
+    "llm-evaluation"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "Multi-Agent-LLMs/mallm",
+   "stargazers_count": 73,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-10-10T09:56:36Z",
+   "description": "MALLM, EMNLP 2025 Demo: a framework for multi-agent LLM debate. Combine personas, response generators, discussion paradigms and decision protocols into more than 144 setups, run them on an OpenAI-compatible endpoint and evaluate the results.",
+   "topics": [
+    "debate",
+    "emnlp-2025",
+    "framework",
+    "large-language-models",
+    "llm",
+    "llm-agents",
+    "multi-agent",
+    "multi-agent-debate",
+    "multi-agent-systems",
+    "nlp",
+    "python"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "SAP/agent-quality-inspect",
+   "stargazers_count": 79,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-06-26T05:40:53Z",
+   "description": "Evaluation package that allows benchmarking of agentic AIs from various sources and frameworks by producing statistical results which can be compared across different use cases and datasets.",
+   "topics": [
+    "agentic-ai",
+    "error-analysis",
+    "evaluation",
+    "llm",
+    "llm-as-a-judge",
+    "metrics",
+    "user-proxy"
+   ],
+   "license": {
+    "spdx_id": "Apache-2.0"
+   }
+  },
+  {
+   "full_name": "ernie-research/DCore",
+   "stargazers_count": 50,
+   "archived": false,
+   "fork": false,
+   "pushed_at": "2026-10-30T12:37:46Z",
+   "description": "Speculative decoding has plenty of tricks. Which ones actually make LLMs faster? Explore 7 methods, 26 checkpoints, and a shared training and evaluation framework.",
+   "topics": [
+    "speculative-decoding"
+   ],
+   "license": {
+    "spdx_id": "MIT"
+   }
+  }
+ ]
+}
