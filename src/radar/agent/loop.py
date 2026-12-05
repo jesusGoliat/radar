@@ -106,6 +106,11 @@ class Agent:
                 emit(TurnEvent("assistant", text=msg.content or ""))
                 break
             if _step == MAX_STEPS:
+                # Cada tool_call necesita su respuesta para que el historial siga siendo válido.
+                for c in calls:
+                    self.messages.append(
+                        {"role": "tool", "tool_call_id": c.id, "content": '{"ok": false, "summary": "límite de herramientas"}'}
+                    )
                 emit(TurnEvent("error", text="Se alcanzó el límite de herramientas en este turno."))
                 break
             for c in calls:
