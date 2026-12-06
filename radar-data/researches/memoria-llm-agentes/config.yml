@@ -1,0 +1,25 @@
+slug: memoria-llm-agentes
+request: buscar herramientas de memoria para agentes LLM
+queries:
+- LLM agent memory
+- agent memory store
+- vector memory LLM
+- semantic memory agents
+awesome_lists:
+  max_lists: 2
+  max_repos_per_list: 150
+filters:
+  min_stars: 50
+  pushed_within_days: 180
+  exclude:
+  - tutorial
+  - archived
+  - no_license
+  - fork
+requirements: []
+default_sort: stars_30d
+finalists: 30
+notify:
+  issue: true
+  feed: true
+  top_changes: 5

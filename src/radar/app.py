@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import os
+import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
@@ -80,7 +81,7 @@ def _deep_dive(settings: Settings) -> Callable[[str, str], dict[str, Any]] | Non
 
 
 def build_session(settings: Settings) -> Session:
-    return Session(
+    session = Session(
         deep_dive=_deep_dive(settings),
         settings=settings,
         store=Store(settings.data_dir),
@@ -88,6 +89,45 @@ def build_session(settings: Settings) -> Session:
         tracking_repo=tracking_repo(),
         github_token=os.environ.get("GITHUB_TOKEN") or settings.github_token,
     )
+    # El avance pasa por session.progress, que la interfaz cambia en cada turno.
+    session.deps_factory = lambda: make_deps(settings, cards=True, progress=lambda m: session.progress(m))
+    return session
+
+
+class ProgressBox:
+    """Recuadro de estado: fase actual, avance del pipeline y segundos transcurridos."""
+
+    def __init__(self, status: Any) -> None:
+        self.status = status
+        self.started = time.monotonic()
+        self.phase = "Pensando…"
+
+    def _label(self, detail: str = "") -> str:
+        secs = int(time.monotonic() - self.started)
+        text = f"{self.phase} {detail}".strip() if detail else self.phase
+        return f"{text} · {secs} s"
+
+    def on_event(self, ev: TurnEvent) -> None:
+        if ev.kind == "tool_call":
+            self.phase = TOOL_LABELS.get(ev.name, "Trabajando…")
+            if ev.name == "search_repos":
+                self.status.write(
+                    "La primera búsqueda de un tema mide cientos de repos y tarda unos minutos; "
+                    "si se repite esta semana, usa la caché."
+                )
+            self.status.update(label=self._label())
+        elif ev.kind == "tool_result":
+            self.status.write(ev.text)
+            self.phase = "Redactando la respuesta…"
+            self.status.update(label=self._label())
+
+    def on_progress(self, msg: str) -> None:
+        # Las fases del pipeline se escriben como líneas; los contadores solo actualizan la etiqueta.
+        if ":" in msg and "/" in msg.rsplit(":", 1)[1]:
+            self.status.update(label=self._label(f"— {msg}"))
+        else:
+            self.status.write(msg)
+            self.status.update(label=self._label())
 
 
 def build_agent(settings: Settings) -> Agent:
@@ -245,8 +285,17 @@ def main() -> None:
     if text:
         with st.chat_message("user"):
             st.markdown(text)
-        with st.chat_message("assistant"), st.spinner("Trabajando…"):
-            events = agent.turn(text)
+        with st.chat_message("assistant"):
+            with st.status("Pensando…", expanded=False) as status:
+                box = ProgressBox(status)
+                agent.on_event = box.on_event
+                agent.session.progress = box.on_progress
+                try:
+                    events = agent.turn(text)
+                finally:
+                    agent.on_event = lambda _e: None
+                    agent.session.progress = lambda _m: None
+                status.update(label=f"Listo · {int(time.monotonic() - box.started)} s", state="complete")
             render_events(events)
         st.session_state["history"] += [("user", text), ("events", events)]
 

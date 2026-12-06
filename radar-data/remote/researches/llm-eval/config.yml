@@ -1,0 +1,26 @@
+slug: llm-eval
+request: herramientas open source para evaluar agentes LLM en Python y activas
+queries:
+- llm evaluation framework language:python
+- topic:llm-evaluation language:python
+- agent evaluation benchmark language:python
+- llm testing assertions language:python
+- llm evals language:python
+awesome_lists:
+  max_lists: 2
+  max_repos_per_list: 150
+filters:
+  min_stars: 50
+  pushed_within_days: 180
+  exclude:
+  - tutorial
+  - archived
+  - no_license
+  - fork
+requirements: []
+default_sort: stars_30d
+finalists: 30
+notify:
+  issue: true
+  feed: true
+  top_changes: 5

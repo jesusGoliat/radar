@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import sys
+from collections.abc import Callable
 from pathlib import Path
 from typing import Annotated, Any
 
@@ -32,7 +33,7 @@ def _requirements_fn() -> RequirementsFn | None:
     return fetch_requirements
 
 
-def make_deps(settings: Settings, *, cards: bool, quiet: bool = False) -> Deps:
+def make_deps(settings: Settings, *, cards: bool, quiet: bool = False, progress: Callable[[str], None] | None = None) -> Deps:
     usage = UsageCounter()
     llm_cards: LLM | None = None
     if cards:
@@ -48,7 +49,7 @@ def make_deps(settings: Settings, *, cards: bool, quiet: bool = False) -> Deps:
         llm_cards=llm_cards,
         requirements_fn=_requirements_fn(),
         concurrency=settings.http_concurrency,
-        progress=(lambda _m: None) if quiet else (lambda m: _err(f"· {m}")),
+        progress=progress or ((lambda _m: None) if quiet else (lambda m: _err(f"· {m}"))),
     )
 
 

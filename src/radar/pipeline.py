@@ -120,11 +120,14 @@ def measure_all(deps: Deps, candidates: list[Candidate], week: str) -> list[Repo
         )
 
     rows: list[RepoRow] = []
+    total = len(candidates)
+    step = 5 if total <= 100 else 10
     with ThreadPoolExecutor(max_workers=deps.concurrency) as pool:
+        # pool.map entrega en orden en este hilo: progress nunca se llama desde un hilo del pool.
         for i, row in enumerate(pool.map(one, candidates), 1):
             rows.append(row)
-            if i % 25 == 0:
-                deps.progress(f"medidos {i}/{len(candidates)}")
+            if i % step == 0 or i == total:
+                deps.progress(f"Midiendo estrellas y dependientes: {i}/{total} repos")
     return rows
 
 
@@ -171,7 +174,7 @@ def complete_finalists(
         pending = [r for r in top if r.repo not in done]
         if not pending:
             break
-        deps.progress(f"completando {len(pending)} finalistas")
+        deps.progress(f"Finalistas: CAF y ficha del README 0/{len(pending)}")
         reqs: dict[str, Requirements] = {}
         if deps.requirements_fn is not None and cfg.requirements:
             try:
@@ -187,7 +190,8 @@ def complete_finalists(
             return row
 
         with ThreadPoolExecutor(max_workers=deps.concurrency) as pool:
-            list(pool.map(work, pending))
+            for i, _row in enumerate(pool.map(work, pending), 1):
+                deps.progress(f"Finalistas: CAF y ficha del README {i}/{len(pending)}")
         done.update(r.repo for r in pending)
 
         removed: set[str] = set()
@@ -238,7 +242,7 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
     antes de que el usuario confirme."""
     sort = sort or cfg.default_sort
     week = iso_week(deps.now)
-    deps.progress(f"buscando con {len(cfg.queries)} consultas")
+    deps.progress(f"Buscando en GitHub con {len(cfg.queries)} consultas")
     disc = discovery.discover(
         deps.gh,
         cfg.queries,
@@ -251,6 +255,7 @@ def run_research(cfg: ResearchConfig, deps: Deps, *, sort: SortKey | None = None
     dropped = {k: len(v) for k, v in filtered.dropped.items()}
     dropped_repos = {k: sorted(v) for k, v in filtered.dropped.items()}
     deps.progress(f"{len(filtered.kept)} candidatos tras filtros; midiendo estrellas y dependientes")
+    deps.progress(f"Midiendo estrellas y dependientes: 0/{len(filtered.kept)} repos")
     rows = measure_all(deps, filtered.kept, week)
     ambiguous = {a.lower() for a in filtered.ambiguous}
     rows = complete_finalists(deps, rows, cfg, sort, week, ambiguous, dropped)

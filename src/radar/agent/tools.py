@@ -64,6 +64,8 @@ class Session:
     result: ResearchResult | None = None  # investigación en curso
     pending: PendingAction | None = None
     deep_dive: Callable[[str, str], dict[str, Any]] | None = None  # (repo, pregunta) -> JSON validado (v0.4)
+    # Avance del pipeline («Midiendo …: 120/340 repos»); la interfaz lo sustituye en cada turno.
+    progress: Callable[[str], None] = field(default=lambda _m: None)
 
 
 # --------------------------------------------------------------------------- argumentos
